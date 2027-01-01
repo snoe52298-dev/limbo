@@ -324,7 +324,7 @@ build_291() {
         --disable-gtk \
         --disable-vte \
         --disable-opengl \
-        --extra-cflags="-fPIC -DSDL_MAIN_HANDLED -O3" \
+        --extra-cflags="-fPIC -DSDL_MAIN_HANDLED -O3 -I$JNI_ROOT/SDL2/include -I$JNI_ROOT/compat -D__LIMBO_SDL_FORCE_HARDWARE_RENDERING__" \
         --extra-ldflags="-shared -L$LIBS_DIR -lcompat-limbo" )
     say "building qemu-system-x86_64 (2.9.1)"
     make -C "$BUILD_291" -j "$JOBS" subdir-x86_64-softmmu
