@@ -142,7 +142,9 @@ make_toolchain() {
             cpp) cc="$NDK_BIN/clang++" ;;
             *)   cc="$NDK_BIN/clang" ;;
         esac
-        printf '#!/bin/sh\nexec %s --target=aarch64-linux-android%s "$@"\n' \
+        # Recent meson emits an empty "-Wl,-rpath," which makes lld swallow the
+        # next linker flag ("stray --end-group"); drop that one argument.
+        printf '#!/bin/sh\nfor a; do shift; [ "$a" = "-Wl,-rpath," ] || set -- "$@" "$a"; done\nexec %s --target=aarch64-linux-android%s "$@"\n' \
             "$cc" "$API" > "$TOOLCHAIN/aarch64-linux-android-$t"
     done
     # QEMU is linked with full LTO over the whole tree -- every object, no
