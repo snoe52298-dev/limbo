@@ -1,0 +1,400 @@
+
+extern "C" {
+extern char* _Nullable * _Nullable environ;
+__attribute__((__noreturn__)) void _exit(int __status);
+pid_t fork(void);
+pid_t vfork(void) __attribute__((__returns_twice__));
+pid_t getpid(void);
+pid_t gettid(void);
+pid_t getpgid(pid_t __pid);
+int setpgid(pid_t __pid, pid_t __pgid);
+pid_t getppid(void);
+pid_t getpgrp(void);
+int setpgrp(void);
+pid_t getsid(pid_t __pid);
+pid_t setsid(void);
+int execv(const char* _Nonnull __path, char* _Nullable const* _Nullable __argv);
+int execvp(const char* _Nonnull __file, char* _Nullable const* _Nullable __argv);
+int execvpe(const char* _Nonnull __file, char* _Nullable const* _Nullable __argv, char* _Nullable const* _Nullable __envp);
+int execve(const char* _Nonnull __file, char* _Nullable const* _Nullable __argv, char* _Nullable const* _Nullable __envp);
+int execl(const char* _Nonnull __path, const char* _Nullable __arg0, ...) __attribute__((__sentinel__));
+int execlp(const char* _Nonnull __file, const char* _Nullable __arg0, ...) __attribute__((__sentinel__));
+int execle(const char* _Nonnull __path, const char* _Nullable __arg0, ... )
+    __attribute__((__sentinel__(1)));
+int fexecve(int __fd, char* _Nullable const* _Nullable __argv, char* _Nullable const* _Nullable __envp) __attribute__((__availability__(android,strict,introduced=28 )));
+int nice(int __incr);
+int setegid(gid_t __gid);
+int seteuid(uid_t __uid);
+int setgid(gid_t __gid);
+int setregid(gid_t __rgid, gid_t __egid);
+int setresgid(gid_t __rgid, gid_t __egid, gid_t __sgid);
+int setresuid(uid_t __ruid, uid_t __euid, uid_t __suid);
+int setreuid(uid_t __ruid, uid_t __euid);
+int setuid(uid_t __uid);
+uid_t getuid(void);
+uid_t geteuid(void);
+gid_t getgid(void);
+gid_t getegid(void);
+int getgroups(int __size, gid_t* _Nullable __list);
+int setgroups(size_t __size, const gid_t* _Nullable __list);
+int getresuid(uid_t* _Nonnull __ruid, uid_t* _Nonnull __euid, uid_t* _Nonnull __suid);
+int getresgid(gid_t* _Nonnull __rgid, gid_t* _Nonnull __egid, gid_t* _Nonnull __sgid);
+char* _Nullable getlogin(void);
+int getlogin_r(char* _Nonnull __buffer, size_t __buffer_size) __attribute__((__availability__(android,strict,introduced=28 )));
+long fpathconf(int __fd, int __name);
+long pathconf(const char* _Nonnull __path, int __name);
+int access(const char* _Nonnull __path, int __mode);
+int faccessat(int __dirfd, const char* _Nonnull __path, int __mode, int __flags);
+int link(const char* _Nonnull __old_path, const char* _Nonnull __new_path);
+int linkat(int __old_dir_fd, const char* _Nonnull __old_path, int __new_dir_fd, const char* _Nonnull __new_path, int __flags);
+int unlink(const char* _Nonnull __path);
+int unlinkat(int __dirfd, const char* _Nonnull __path, int __flags);
+int chdir(const char* _Nonnull __path);
+int fchdir(int __fd);
+int rmdir(const char* _Nonnull __path);
+int pipe(int __fds[_Nonnull 2]);
+int pipe2(int __fds[_Nonnull 2], int __flags);
+int chroot(const char* _Nonnull __path);
+int symlink(const char* _Nonnull __old_path, const char* _Nonnull __new_path);
+int symlinkat(const char* _Nonnull __old_path, int __new_dir_fd, const char* _Nonnull __new_path);
+ssize_t readlink(const char* _Nonnull __path, char* _Nonnull __buf, size_t __buf_size);
+ssize_t readlinkat(int __dir_fd, const char* _Nonnull __path, char* _Nonnull __buf, size_t __buf_size);
+int chown(const char* _Nonnull __path, uid_t __owner, gid_t __group);
+int fchown(int __fd, uid_t __owner, gid_t __group);
+int fchownat(int __dir_fd, const char* _Nonnull __path, uid_t __owner, gid_t __group, int __flags);
+int lchown(const char* _Nonnull __path, uid_t __owner, gid_t __group);
+char* _Nullable getcwd(char* _Nullable __buf, size_t __size);
+void sync(void);
+int syncfs(int __fd) __attribute__((__availability__(android,strict,introduced=28 )));
+int close(int __fd);
+ssize_t read(int __fd, void* _Null_unspecified __buf, size_t __count);
+ssize_t write(int __fd, const void* _Null_unspecified __buf, size_t __count);
+int dup(int __old_fd);
+int dup2(int __old_fd, int __new_fd);
+int dup3(int __old_fd, int __new_fd, int __flags);
+int fsync(int __fd);
+int fdatasync(int __fd);
+int truncate(const char* _Nonnull __path, off_t __length);
+off_t lseek(int __fd, off_t __offset, int __whence);
+ssize_t pread(int __fd, void* _Nonnull __buf, size_t __count, off_t __offset);
+ssize_t pwrite(int __fd, const void* _Nonnull __buf, size_t __count, off_t __offset);
+int ftruncate(int __fd, off_t __length);
+int truncate64(const char* _Nonnull __path, off64_t __length);
+off64_t lseek64(int __fd, off64_t __offset, int __whence);
+ssize_t pread64(int __fd, void* _Nonnull __buf, size_t __count, off64_t __offset);
+ssize_t pwrite64(int __fd, const void* _Nonnull __buf, size_t __count, off64_t __offset);
+int ftruncate64(int __fd, off64_t __length);
+int pause(void);
+unsigned int alarm(unsigned int __seconds);
+unsigned int sleep(unsigned int __seconds);
+int usleep(useconds_t __microseconds);
+int gethostname(char* _Nonnull _buf, size_t __buf_size);
+int sethostname(const char* _Nonnull __name, size_t __n) __attribute__((__availability__(android,strict,introduced=23 )));
+int brk(void* _Nonnull __addr);
+void* _Nullable sbrk(ptrdiff_t __increment);
+int isatty(int __fd);
+char* _Nullable ttyname(int __fd);
+int ttyname_r(int __fd, char* _Nonnull __buf, size_t __buf_size);
+int acct(const char* _Nullable __path);
+int getpagesize(void) __attribute__((__const__));
+long syscall(long __number, ...);
+int daemon(int __no_chdir, int __no_close);
+pid_t tcgetpgrp(int __fd);
+int tcsetpgrp(int __fd, pid_t __pid);
+int getdomainname(char* _Nonnull __buf, size_t __buf_size) __attribute__((__availability__(android,strict,introduced=26 )));
+int setdomainname(const char* _Nonnull __name, size_t __n) __attribute__((__availability__(android,strict,introduced=26 )));
+void swab(const void* _Nonnull __src, void* _Nonnull __dst, ssize_t __byte_count) __attribute__((__availability__(android,strict,introduced=28 )));
+}
+extern "C" {
+typedef voidpf (*alloc_func)(voidpf opaque, uInt items, uInt size);
+typedef void (*free_func)(voidpf opaque, voidpf address);
+struct internal_state;
+typedef struct z_stream_s {
+            Bytef *next_in;
+    uInt avail_in;
+    uLong total_in;
+    Bytef *next_out;
+    uInt avail_out;
+    uLong total_out;
+            char *msg;
+    struct internal_state *state;
+    alloc_func zalloc;
+    free_func zfree;
+    voidpf opaque;
+    int data_type;
+    uLong adler;
+    uLong reserved;
+} z_stream;
+typedef z_stream *z_streamp;
+typedef struct gz_header_s {
+    int text;
+    uLong time;
+    int xflags;
+    int os;
+    Bytef *extra;
+    uInt extra_len;
+    uInt extra_max;
+    Bytef *name;
+    uInt name_max;
+    Bytef *comment;
+    uInt comm_max;
+    int hcrc;
+    int done;
+} gz_header;
+typedef gz_header *gz_headerp;
+extern const char * zlibVersion(void);
+extern int deflate(z_streamp strm, int flush);
+extern int deflateEnd(z_streamp strm);
+extern int inflate(z_streamp strm, int flush);
+extern int inflateEnd(z_streamp strm);
+extern int deflateSetDictionary(z_streamp strm,
+                                         const Bytef *dictionary,
+                                         uInt dictLength);
+extern int deflateGetDictionary(z_streamp strm,
+                                         Bytef *dictionary,
+                                         uInt *dictLength);
+extern int deflateCopy(z_streamp dest,
+                                z_streamp source);
+extern int deflateReset(z_streamp strm);
+extern int deflateParams(z_streamp strm,
+                                  int level,
+                                  int strategy);
+extern int deflateTune(z_streamp strm,
+                                int good_length,
+                                int max_lazy,
+                                int nice_length,
+                                int max_chain);
+extern uLong deflateBound(z_streamp strm,
+                                   uLong sourceLen);
+extern int deflatePending(z_streamp strm,
+                                   unsigned *pending,
+                                   int *bits);
+extern int deflatePrime(z_streamp strm,
+                                 int bits,
+                                 int value);
+extern int deflateSetHeader(z_streamp strm,
+                                     gz_headerp head);
+extern int inflateSetDictionary(z_streamp strm,
+                                         const Bytef *dictionary,
+                                         uInt dictLength);
+extern int inflateGetDictionary(z_streamp strm,
+                                         Bytef *dictionary,
+                                         uInt *dictLength);
+extern int inflateSync(z_streamp strm);
+extern int inflateCopy(z_streamp dest,
+                                z_streamp source);
+extern int inflateReset(z_streamp strm);
+extern int inflateReset2(z_streamp strm,
+                                  int windowBits);
+extern int inflatePrime(z_streamp strm,
+                                 int bits,
+                                 int value);
+extern long inflateMark(z_streamp strm);
+extern int inflateGetHeader(z_streamp strm,
+                                     gz_headerp head);
+typedef unsigned (*in_func)(void *,
+                                    unsigned char * *);
+typedef int (*out_func)(void *, unsigned char *, unsigned);
+extern int inflateBack(z_streamp strm,
+                                in_func in, void *in_desc,
+                                out_func out, void *out_desc);
+extern int inflateBackEnd(z_streamp strm);
+extern uLong zlibCompileFlags(void);
+extern int compress(Bytef *dest, uLongf *destLen,
+                             const Bytef *source, uLong sourceLen);
+extern int compress2(Bytef *dest, uLongf *destLen,
+                              const Bytef *source, uLong sourceLen,
+                              int level);
+extern uLong compressBound(uLong sourceLen);
+extern int uncompress(Bytef *dest, uLongf *destLen,
+                               const Bytef *source, uLong sourceLen);
+extern int uncompress2(Bytef *dest, uLongf *destLen,
+                                const Bytef *source, uLong *sourceLen);
+typedef struct gzFile_s *gzFile;
+extern gzFile gzdopen(int fd, const char *mode);
+extern int gzbuffer(gzFile file, unsigned size);
+extern int gzsetparams(gzFile file, int level, int strategy);
+extern int gzread(gzFile file, voidp buf, unsigned len);
+extern z_size_t gzfread(voidp buf, z_size_t size, z_size_t nitems,
+                                 gzFile file);
+extern int gzwrite(gzFile file, voidpc buf, unsigned len);
+extern z_size_t gzfwrite(voidpc buf, z_size_t size,
+                                  z_size_t nitems, gzFile file);
+extern int gzprintf(gzFile file, const char *format, ...);
+extern int gzputs(gzFile file, const char *s);
+extern char * gzgets(gzFile file, char *buf, int len);
+extern int gzputc(gzFile file, int c);
+extern int gzgetc(gzFile file);
+extern int gzungetc(int c, gzFile file);
+extern int gzflush(gzFile file, int flush);
+extern int gzrewind(gzFile file);
+extern int gzeof(gzFile file);
+extern int gzdirect(gzFile file);
+extern int gzclose(gzFile file);
+extern int gzclose_r(gzFile file);
+extern int gzclose_w(gzFile file);
+extern const char * gzerror(gzFile file, int *errnum);
+extern void gzclearerr(gzFile file);
+extern uLong adler32(uLong adler, const Bytef *buf, uInt len);
+extern uLong adler32_z(uLong adler, const Bytef *buf,
+                                z_size_t len);
+extern uLong crc32(uLong crc, const Bytef *buf, uInt len);
+extern uLong crc32_z(uLong crc, const Bytef *buf,
+                              z_size_t len);
+extern uLong crc32_combine_op(uLong crc1, uLong crc2, uLong op);
+extern int deflateInit_(z_streamp strm, int level,
+                                 const char *version, int stream_size);
+extern int inflateInit_(z_streamp strm,
+                                 const char *version, int stream_size);
+extern int deflateInit2_(z_streamp strm, int level, int method,
+                                  int windowBits, int memLevel,
+                                  int strategy, const char *version,
+                                  int stream_size);
+extern int inflateInit2_(z_streamp strm, int windowBits,
+                                  const char *version, int stream_size);
+extern int inflateBackInit_(z_streamp strm, int windowBits,
+                                     unsigned char *window,
+                                     const char *version,
+                                     int stream_size);
+struct gzFile_s {
+    unsigned have;
+    unsigned char *next;
+    off_t pos;
+};
+extern int gzgetc_(gzFile file);
+   extern gzFile gzopen(const char *, const char *);
+   extern off_t gzseek(gzFile, off_t, int);
+   extern off_t gztell(gzFile);
+   extern off_t gzoffset(gzFile);
+   extern uLong adler32_combine(uLong, uLong, off_t);
+   extern uLong crc32_combine(uLong, uLong, off_t);
+   extern uLong crc32_combine_gen(off_t);
+extern const char * zError(int);
+extern int inflateSyncPoint(z_streamp);
+extern const z_crc_t * get_crc_table(void);
+extern int inflateUndermine(z_streamp, int);
+extern int inflateValidate(z_streamp, int);
+extern unsigned long inflateCodesUsed(z_streamp);
+extern int inflateResetKeep(z_streamp);
+extern int deflateResetKeep(z_streamp);
+extern int gzvprintf(gzFile file,
+                                           const char *format,
+                                           va_list va);
+}
+ "MESON_GET_DEFINE_DELIMITER_START"
+"1.3.0.1-motley"
+"MESON_GET_DEFINE_DELIMITER_END"
+-----------
+Run-time dependency zlib found: YES 1.3.0.1-motley
+Running compile:
+Working directory:  /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/tmptrr6cijs
+Code:
+
+  int main (int argc, char ** argv) {
+    return 0;
+  }
+-----------
+Command line: `aarch64-linux-android29-clang /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/tmptrr6cijs/testfile.c -o /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/tmptrr6cijs/output.exe -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DSDL_MAIN_HANDLED -fPIC -O3 -mtune=cortex-a76 -fno-plt -fomit-frame-pointer -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -Werror=implicit-function-declaration -std=gnu11 -latomic -Wl,-O1 -Wl,--icf=all` -> 0
+Checking if "check for -latomic" links: YES 
+Running compile:
+Working directory:  /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/tmpieofo883
+Code:
+int main(void) { return 0; }
+
+-----------
+Command line: `aarch64-linux-android29-clang /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/tmpieofo883/testfile.c -o /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/tmpieofo883/output.exe -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DSDL_MAIN_HANDLED -fPIC -O3 -mtune=cortex-a76 -fno-plt -fomit-frame-pointer -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -Werror=implicit-function-declaration -latomic -Wl,--allow-shlib-undefined -Wl,-O1 -Wl,--icf=all` -> 0
+Library atomic found: YES
+Running compile:
+Working directory:  /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/tmplkzr6mqq
+Code:
+#include <libintl.h>
+
+int main() {
+    gettext("Hello world");
+}
+-----------
+Command line: `aarch64-linux-android29-clang++ /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/tmplkzr6mqq/testfile.cpp -o /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/tmplkzr6mqq/output.exe -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DSDL_MAIN_HANDLED -fPIC -O3 -mtune=cortex-a76 -fno-plt -fomit-frame-pointer -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -Werror=implicit-function-declaration -Wl,-O1 -Wl,--icf=all` -> 1
+stderr:
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/tmplkzr6mqq/testfile.cpp:1:10: fatal error: 'libintl.h' file not found
+    1 | #include <libintl.h>
+      |          ^~~~~~~~~~~
+1 error generated.
+-----------
+Running compile:
+Working directory:  /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/tmpj_8i5sir
+Code:
+
+        #ifdef __has_include
+         #if !__has_include("libintl.h")
+          #error "Header 'libintl.h' could not be found"
+         #endif
+        #else
+         #include <libintl.h>
+        #endif
+-----------
+Command line: `aarch64-linux-android29-clang++ /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/tmpj_8i5sir/testfile.cpp -E -P -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DSDL_MAIN_HANDLED -fPIC -O3 -mtune=cortex-a76 -fno-plt -fomit-frame-pointer -D_FILE_OFFSET_BITS=64 -P -O0 -U_FORTIFY_SOURCE -fpermissive -Werror=implicit-function-declaration` -> 1
+stderr:
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/tmpj_8i5sir/testfile.cpp:4:12: error: "Header 'libintl.h' could not be found"
+    4 |           #error "Header 'libintl.h' could not be found"
+      |            ^
+1 error generated.
+-----------
+Running compile:
+Working directory:  /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/tmpbyf7l3r8
+Code:
+int main(void) { return 0; }
+
+-----------
+Command line: `aarch64-linux-android29-clang++ /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/tmpbyf7l3r8/testfile.cpp -o /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/tmpbyf7l3r8/output.exe -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DSDL_MAIN_HANDLED -fPIC -O3 -mtune=cortex-a76 -fno-plt -fomit-frame-pointer -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -Werror=implicit-function-declaration -lintl -Wl,--allow-shlib-undefined -Wl,-O1 -Wl,--icf=all` -> 1
+stderr:
+ld.lld: error: unable to find library -lintl
+clang++: error: linker command failed with exit code 1 (use -v to see invocation)
+-----------
+Run-time dependency intl found: NO  (tried builtin and system)
+Using cached compile:
+Cached command line:  aarch64-linux-android29-clang++ /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/tmplkzr6mqq/testfile.cpp -o /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/tmplkzr6mqq/output.exe -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DSDL_MAIN_HANDLED -fPIC -O3 -mtune=cortex-a76 -fno-plt -fomit-frame-pointer -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -Werror=implicit-function-declaration -Wl,-O1 -Wl,--icf=all 
+
+Code:
+ #include <libintl.h>
+
+int main() {
+    gettext("Hello world");
+}
+Cached compiler stdout:
+ 
+Cached compiler stderr:
+ /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/tmplkzr6mqq/testfile.cpp:1:10: fatal error: 'libintl.h' file not found
+    1 | #include <libintl.h>
+      |          ^~~~~~~~~~~
+1 error generated.
+
+Using cached compile:
+Cached command line:  aarch64-linux-android29-clang++ /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/tmpj_8i5sir/testfile.cpp -E -P -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DSDL_MAIN_HANDLED -fPIC -O3 -mtune=cortex-a76 -fno-plt -fomit-frame-pointer -D_FILE_OFFSET_BITS=64 -P -O0 -U_FORTIFY_SOURCE -fpermissive -Werror=implicit-function-declaration 
+
+Code:
+ 
+        #ifdef __has_include
+         #if !__has_include("libintl.h")
+          #error "Header 'libintl.h' could not be found"
+         #endif
+        #else
+         #include <libintl.h>
+        #endif
+Cached compiler stdout:
+ 
+
+Cached compiler stderr:
+ /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/tmpj_8i5sir/testfile.cpp:4:12: error: "Header 'libintl.h' could not be found"
+    4 |           #error "Header 'libintl.h' could not be found"
+      |            ^
+1 error generated.
+
+Run-time dependency intl found: NO  (tried builtin and system)
+Looking for a fallback subproject for the dependency intl
+ERROR: Subproject proxy-libintl is buildable: NO
+
+glib/meson.build:2353:12: ERROR: Automatic wrap-based subproject downloading is disabled
+
+::endgroup::
+
+make: *** [Makefile:241: deps-glib] Error 1
