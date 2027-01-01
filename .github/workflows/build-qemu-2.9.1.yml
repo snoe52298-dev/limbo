@@ -58,6 +58,12 @@ jobs:
         working-directory: ${{ env.JNI }}/glib
         run: meson subprojects download 2>&1 | tee -a /tmp/build.log
 
+      - name: Work around meson/lld empty-rpath bug in libslirp (skip version script)
+        working-directory: ${{ env.JNI }}
+        run: |
+          sed -i "s/^if cc.has_link_argument(/if false and cc.has_link_argument(/" slirp/meson.build
+          grep -n "if false and cc.has_link_argument" slirp/meson.build
+
       - name: Build dependencies (make deps)
         working-directory: ${{ env.JNI }}
         run: make deps 2>&1 | tee -a /tmp/build.log
