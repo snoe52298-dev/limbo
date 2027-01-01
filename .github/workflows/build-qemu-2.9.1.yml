@@ -8,6 +8,13 @@ on:
 
 # ubuntu-22.04 on purpose: QEMU 2.9.1's scripts/qapi need python2.7,
 # which is still packaged there but not on 24.04.
+permissions:
+  contents: write
+
+defaults:
+  run:
+    shell: bash
+
 jobs:
   qemu-2-9-1:
     runs-on: ubuntu-22.04
@@ -43,19 +50,29 @@ jobs:
 
       - name: Fetch dependency sources (glib, pixman, libffi, SDL2)
         working-directory: ${{ env.JNI }}
-        run: ./fetch-deps.sh
+        run: ./fetch-deps.sh 2>&1 | tee -a /tmp/build.log
 
       - name: Build dependencies (make deps)
         working-directory: ${{ env.JNI }}
-        run: make deps
+        run: make deps 2>&1 | tee -a /tmp/build.log
 
       - name: Build libcompat-limbo.so and SDL2 (make ndk)
         working-directory: ${{ env.JNI }}
-        run: make ndk
+        run: make ndk 2>&1 | tee -a /tmp/build.log
 
       - name: Build QEMU 2.9.1
         working-directory: ${{ env.JNI }}
-        run: ./build-qemu.sh 2.9.1
+        run: ./build-qemu.sh 2.9.1 2>&1 | tee -a /tmp/build.log
+
+      - name: Save log tail to repo on failure
+        if: failure()
+        run: |
+          tail -n 400 /tmp/build.log > /tmp/tail.txt || echo "no log" > /tmp/tail.txt
+          B64=$(base64 -w0 /tmp/tail.txt)
+          curl -s -X PUT -H "Authorization: Bearer ${{ github.token }}" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/contents/ci-logs/run-${{ github.run_id }}.txt" \
+            -d "{\"message\":\"ci: build log tail\",\"content\":\"$B64\",\"branch\":\"master\"}" > /dev/null
 
       - name: Show result
         run: ls -l limbo-android-lib/src/main/libs/arm64-v8a/
