@@ -1,10 +1,20 @@
-name: Build QEMU 2.9.1 (legacy backend)
+name: Build Limbo Arc APK (QEMU 2.9.1)
 
 on:
   workflow_dispatch:
+    inputs:
+      default_backend:
+        description: "QEMU backend the app starts with (only 2.9.1 is built here)"
+        type: choice
+        options: ["2.9.1"]
+        default: "2.9.1"
+      publish_release:
+        description: "Also attach the APK to a GitHub pre-release"
+        type: boolean
+        default: true
   push:
     paths:
-      - ".github/workflows/build-qemu-2.9.1.yml"
+      - ".github/workflows/build-apk.yml"
 
 # ubuntu-22.04 on purpose: QEMU 2.9.1's scripts/qapi need python2.7,
 # which is still packaged there but not on 24.04.
@@ -16,9 +26,9 @@ defaults:
     shell: bash
 
 jobs:
-  qemu-2-9-1:
+  apk:
     runs-on: ubuntu-22.04
-    timeout-minutes: 180
+    timeout-minutes: 240
     env:
       NDK_VERSION: r28c            # 28.2.13676358, the NDK the repo was built with
       JNI: limbo-android-lib/src/main/jni
@@ -95,24 +105,78 @@ jobs:
         working-directory: ${{ env.JNI }}
         run: ./build-qemu.sh 2.9.1 2>&1 | tee -a /tmp/build.log
 
+      - name: Build qemu-img (libqemuimg.so, needed to create/convert disks)
+        working-directory: ${{ env.JNI }}
+        run: ./build-qemu.sh qemu-img 2>&1 | tee -a /tmp/build.log
+
+      - name: Make 2.9.1 the app's default backend
+        run: |
+          sed -i 's/QEMU_VERSION_DEFAULT = QEMU_VERSION_11;/QEMU_VERSION_DEFAULT = QEMU_VERSION_29;/' \
+            limbo-android-lib/src/main/java/com/max2idea/android/limbo/main/Config.java
+          grep -n "QEMU_VERSION_DEFAULT" limbo-android-lib/src/main/java/com/max2idea/android/limbo/main/Config.java
+
+      - name: Show native libraries
+        run: ls -l limbo-android-lib/src/main/libs/arm64-v8a/
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          packages: "platforms;android-36 build-tools;36.0.0"
+
+      - name: Build APK (debug-signed)
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon --stacktrace :limbo-android-x86:assembleDebug 2>&1 | tee -a /tmp/build.log
+
+      - name: Locate APK
+        id: apk
+        run: |
+          APK=$(ls limbo-android-x86/build/outputs/apk/debug/*.apk | head -1)
+          echo "path=$APK" >> "$GITHUB_OUTPUT"
+          ls -l "$APK"
+          unzip -l "$APK" | grep "lib/arm64-v8a" || true
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Limbo-Arc-debug-qemu2.9.1
+          path: ${{ steps.apk.outputs.path }}
+          if-no-files-found: error
+
+      - name: Publish pre-release with the APK
+        if: github.event_name == 'push' || inputs.publish_release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="apk-${{ github.run_number }}"
+          gh release create "$TAG" "${{ steps.apk.outputs.path }}" \
+            --repo "${{ github.repository }}" --prerelease \
+            --title "Limbo Arc (QEMU 2.9.1) build ${{ github.run_number }}" \
+            --notes "Debug-signed APK built by GitHub Actions from commit ${{ github.sha }}. Default backend: QEMU 2.9.1 (x86/x86_64 guests, arm64 phones). Uninstall any older Limbo Arc first: the signing key differs."
+
+      - name: Upload native libraries
+        uses: actions/upload-artifact@v4
+        with:
+          name: native-libs-qemu2.9.1-arm64-v8a
+          path: limbo-android-lib/src/main/libs/arm64-v8a/
+          if-no-files-found: error
+
       - name: Save log tail to repo on failure
         if: failure()
         run: |
           tail -n 150 /tmp/build.log > /tmp/tail.txt || echo "no log" > /tmp/tail.txt
           CL="$JNI/downloads/qemu-2.9.1/build291/config.log"
-          if [ -f "$CL" ]; then echo "=== config.log (tail) ===" >> /tmp/tail.txt; tail -n 80 "$CL" >> /tmp/tail.txt; fi
+          if [ -f "$CL" ]; then echo "=== qemu 2.9.1 config.log (tail) ===" >> /tmp/tail.txt; tail -n 60 "$CL" >> /tmp/tail.txt; fi
+          CL2="$JNI/qemu/build-img/config.log"
+          if [ -f "$CL2" ]; then echo "=== qemu-img config.log (tail) ===" >> /tmp/tail.txt; tail -n 60 "$CL2" >> /tmp/tail.txt; fi
           B64=$(base64 -w0 /tmp/tail.txt)
           curl -s -X PUT -H "Authorization: Bearer ${{ github.token }}" \
             -H "Accept: application/vnd.github+json" \
             "https://api.github.com/repos/${{ github.repository }}/contents/ci-logs/run-${{ github.run_id }}.txt" \
             -d "{\"message\":\"ci: build log tail\",\"content\":\"$B64\",\"branch\":\"master\"}" > /dev/null
-
-      - name: Show result
-        run: ls -l limbo-android-lib/src/main/libs/arm64-v8a/
-
-      - name: Upload native libraries
-        uses: actions/upload-artifact@v4
-        with:
-          name: limbo-qemu-2.9.1-arm64-v8a
-          path: limbo-android-lib/src/main/libs/arm64-v8a/
-          if-no-files-found: error
