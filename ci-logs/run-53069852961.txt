@@ -1,0 +1,231 @@
+  CC      util/uri.o
+  CC      util/notify.o
+  CC      util/qemu-option.o
+  CC      util/qemu-progress.o
+  CC      util/keyval.o
+  CC      util/hexdump.o
+  CC      util/crc32c.o
+  CC      util/uuid.o
+  CC      util/throttle.o
+  CC      util/getauxval.o
+  CC      util/readline.o
+  CC      util/rcu.o
+  CC      util/qemu-coroutine.o
+  CC      util/qemu-coroutine-lock.o
+  CC      util/qemu-coroutine-io.o
+  CC      util/qemu-coroutine-sleep.o
+  CC      util/coroutine-sigaltstack.o
+  CC      util/buffer.o
+  CC      util/timed-average.o
+  CC      util/base64.o
+  CC      util/log.o
+  CC      util/qdist.o
+  CC      util/qht.o
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/util/log.c:67:24: warning: format string is not a string literal (potentially insecure) [-Wformat-security]
+   67 |                 perror(logfilename);
+      |                        ^~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_logutils.h:86:63: note: expanded from macro 'perror'
+   86 | #define perror(x) __android_log_print(ANDROID_LOG_ERROR, TAG, x)
+      |                                                               ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/util/log.c:67:24: note: treat the string as an argument to avoid this
+   67 |                 perror(logfilename);
+      |                        ^
+      |                        "%s", 
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_logutils.h:86:63: note: expanded from macro 'perror'
+   86 | #define perror(x) __android_log_print(ANDROID_LOG_ERROR, TAG, x)
+      |                                                               ^
+  CC      util/range.o
+1 warning generated.
+  CC      util/systemd.o
+  CC      crypto/pbkdf-stub.o
+  CC      stubs/arch-query-cpu-def.o
+  CC      stubs/arch-query-cpu-model-expansion.o
+  CC      stubs/arch-query-cpu-model-comparison.o
+  CC      stubs/arch-query-cpu-model-baseline.o
+  CC      stubs/bdrv-next-monitor-owned.o
+  CC      stubs/blk-commit-all.o
+  CC      stubs/blockdev-close-all-bdrv-states.o
+  CC      stubs/clock-warp.o
+  CC      stubs/cpu-get-clock.o
+  CC      stubs/cpu-get-icount.o
+  CC      stubs/dump.o
+  CC      stubs/error-printf.o
+  CC      stubs/fdset.o
+  CC      stubs/gdbstub.o
+  CC      stubs/get-vm-name.o
+  CC      stubs/iothread.o
+  CC      stubs/iothread-lock.o
+  CC      stubs/is-daemonized.o
+  CC      stubs/machine-init-done.o
+  CC      stubs/migr-blocker.o
+  CC      stubs/monitor.o
+  CC      stubs/notify-event.o
+  CC      stubs/qtest.o
+  CC      stubs/replay.o
+  CC      stubs/runstate-check.o
+  CC      stubs/set-fd-handler.o
+  CC      stubs/slirp.o
+  CC      stubs/sysbus.o
+  CC      stubs/trace-control.o
+  CC      stubs/uuid.o
+  CC      stubs/vm-stop.o
+  CC      stubs/vmstate.o
+  CC      stubs/qmp_pc_dimm_device_list.o
+  CC      stubs/target-monitor-defs.o
+  CC      stubs/target-get-monitor-def.o
+  CC      stubs/pc_madt_cpu_entry.o
+  CC      stubs/vmgenid.o
+  CC      blockdev.o
+  CC      blockdev-nbd.o
+  CC      iothread.o
+  CC      qdev-monitor.o
+  CC      device-hotplug.o
+  CC      os-posix.o
+  CC      page_cache.o
+  CC      accel.o
+  CC      bt-host.o
+  CC      bt-vhci.o
+  CC      dma-helpers.o
+  CC      vl.o
+  CC      tpm.o
+  CC      device_tree.o
+  CC      qmp-marshal.o
+  CC      qmp.o
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/vl.c:2281:15: warning: 'g_memdup' is deprecated: Use 'g_memdup2' instead [-Wdeprecated-declarations]
+ 2281 |         buf = g_memdup(str, size);
+      |               ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/gstrfuncs.h:337:1: note: 'g_memdup' has been explicitly marked deprecated here
+  337 | GLIB_DEPRECATED_IN_2_68_FOR (g_memdup2)
+      | ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/glib-visibility.h:752:40: note: expanded from macro 'GLIB_DEPRECATED_IN_2_68_FOR'
+  752 | #define GLIB_DEPRECATED_IN_2_68_FOR(f) GLIB_DEPRECATED_FOR (f)
+      |                                        ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/glib-visibility.h:31:32: note: expanded from macro 'GLIB_DEPRECATED_FOR'
+   31 | #define GLIB_DEPRECATED_FOR(f) G_DEPRECATED_FOR(f) _GLIB_EXTERN
+      |                                ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/gmacros.h:1313:44: note: expanded from macro 'G_DEPRECATED_FOR'
+ 1313 | #define G_DEPRECATED_FOR(f) __attribute__((__deprecated__("Use '" #f "' instead")))
+      |                                            ^
+  CC      hmp.o
+  CC      cpus-common.o
+  CC      audio/audio.o
+  CC      audio/noaudio.o
+1 warning generated.
+  CC      audio/wavaudio.o
+  CC      audio/mixeng.o
+  CC      audio/sdlaudio.o
+  CC      audio/wavcapture.o
+  CC      backends/rng.o
+  CC      backends/rng-egd.o
+  CC      backends/rng-random.o
+  CC      backends/msmouse.o
+  CC      backends/wctablet.o
+  CC      backends/testdev.o
+  CC      backends/tpm.o
+  CC      backends/hostmem.o
+  CC      backends/hostmem-ram.o
+  CC      backends/hostmem-file.o
+  CC      backends/cryptodev.o
+  CC      backends/cryptodev-builtin.o
+  CC      block/stream.o
+  CXX     disas/arm-a64.o
+In file included from /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/disas/arm-a64.cc:20:
+In file included from /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/include/qemu/osdep.h:75:
+In file included from /opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/unistd.h:41:
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/bits/lockf.h:61:5: error: declaration of 'lockf' has a different language linkage
+   61 | int lockf(int __fd, int __op, off_t __length) __RENAME_IF_FILE_OFFSET64(lockf64) __INTRODUCED_IN(24);
+      |     ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_filesystem.h:35:5: note: previous declaration is here
+   35 | int lockf(int fd, int cmd, off_t len);
+      |     ^
+  CC      disas/i386.o
+  CXX     disas/libvixl/vixl/utils.o
+  CXX     disas/libvixl/vixl/compiler-intrinsics.o
+  CXX     disas/libvixl/vixl/a64/instructions-a64.o
+  CXX     disas/libvixl/vixl/a64/decoder-a64.o
+  CXX     disas/libvixl/vixl/a64/disasm-a64.o
+1 error generated.
+make: *** [/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/rules.mak:89: disas/arm-a64.o] Error 1
+make: *** Waiting for unfinished jobs....
+make: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/build291'
+=== config.log (tail) ===
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/.toolchain/bin/aarch64-linux-android-gcc -pthread -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -Wstrict-prototypes -Wredundant-decls -Wall -Wundef -Wwrite-strings -Wmissing-prototypes -fno-strict-aliasing -fno-common -fwrapv -fPIC -DSDL_MAIN_HANDLED -O3 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/SDL2/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat -D__LIMBO_SDL_FORCE_HARDWARE_RENDERING__ -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DCONFIG_LINUX -D__ANDROID_HAS_SIGNAL__ -D__ANDROID_HAS_FS_IOC__ -D__ANDROID_HAS_SYS_GETTID__ -D__ANDROID_HAS_PARPORT__ -D__ANDROID_HAS_IEEE__ -D__ANDROID_HAS_STATVFS__ -D__ANDROID__HAS_PTHREAD_ATFORK_ -D__ANDROID_HAVE_STRCHRNUL__ -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_logutils.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_filesystem.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_qemu.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_macros.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat.h -Wno-string-plus-int -Wno-initializer-overrides -Wendif-labels -Wno-shift-negative-value -Wno-missing-include-dirs -Wempty-body -Wnested-externs -Wformat-security -Wformat-y2k -Winit-self -Wignored-qualifiers -Wold-style-definition -Wtype-limits -fstack-protector-strong -o config-temp/qemu-conf.exe config-temp/qemu-conf.c -g -shared -L/home/runner/work/limbo/limbo/limbo-android-lib/src/main/libs/arm64-v8a -lcompat-limbo -llog
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/.toolchain/bin/aarch64-linux-android-gcc -pthread -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -Wstrict-prototypes -Wredundant-decls -Wall -Wundef -Wwrite-strings -Wmissing-prototypes -fno-strict-aliasing -fno-common -fwrapv -fPIC -DSDL_MAIN_HANDLED -O3 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/SDL2/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat -D__LIMBO_SDL_FORCE_HARDWARE_RENDERING__ -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DCONFIG_LINUX -D__ANDROID_HAS_SIGNAL__ -D__ANDROID_HAS_FS_IOC__ -D__ANDROID_HAS_SYS_GETTID__ -D__ANDROID_HAS_PARPORT__ -D__ANDROID_HAS_IEEE__ -D__ANDROID_HAS_STATVFS__ -D__ANDROID__HAS_PTHREAD_ATFORK_ -D__ANDROID_HAVE_STRCHRNUL__ -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_logutils.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_filesystem.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_qemu.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_macros.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat.h -Wno-string-plus-int -Wno-initializer-overrides -Wendif-labels -Wno-shift-negative-value -Wno-missing-include-dirs -Wempty-body -Wnested-externs -Wformat-security -Wformat-y2k -Winit-self -Wignored-qualifiers -Wold-style-definition -Wtype-limits -fstack-protector-strong -o config-temp/qemu-conf.exe config-temp/qemu-conf.c -g -shared -L/home/runner/work/limbo/limbo/limbo-android-lib/src/main/libs/arm64-v8a -lcompat-limbo -llog
+In file included from config-temp/qemu-conf.c:1:
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/cpuid.h:14:2: error: this header is for x86 only
+   14 | #error this header is for x86 only
+      |  ^
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/cpuid.h:309:5: error: invalid output constraint '=a' in asm
+  309 |     __cpuid(__leaf, __eax, __ebx, __ecx, __edx);
+      |     ^
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/cpuid.h:273:11: note: expanded from macro '__cpuid'
+  273 |         : "=a"(__eax), "=r" (__ebx), "=c"(__ecx), "=d"(__edx) \
+      |           ^
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/cpuid.h:324:5: error: invalid output constraint '=a' in asm
+  324 |     __cpuid(__leaf, *__eax, *__ebx, *__ecx, *__edx);
+      |     ^
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/cpuid.h:273:11: note: expanded from macro '__cpuid'
+  273 |         : "=a"(__eax), "=r" (__ebx), "=c"(__ecx), "=d"(__edx) \
+      |           ^
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/cpuid.h:338:5: error: invalid output constraint '=a' in asm
+  338 |     __cpuid_count(__leaf, __subleaf, *__eax, *__ebx, *__ecx, *__edx);
+      |     ^
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/cpuid.h:280:11: note: expanded from macro '__cpuid_count'
+  280 |         : "=a"(__eax), "=r" (__ebx), "=c"(__ecx), "=d"(__edx) \
+      |           ^
+config-temp/qemu-conf.c:7:9: error: invalid output constraint '=a' in asm
+    7 |         __cpuid(1, a, b, c, d);
+      |         ^
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/cpuid.h:273:11: note: expanded from macro '__cpuid'
+  273 |         : "=a"(__eax), "=r" (__ebx), "=c"(__ecx), "=d"(__edx) \
+      |           ^
+config-temp/qemu-conf.c:11:9: error: invalid output constraint '=a' in asm
+   11 |         __cpuid_count(7, 0, a, b, c, d);
+      |         ^
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/cpuid.h:280:11: note: expanded from macro '__cpuid_count'
+  280 |         : "=a"(__eax), "=r" (__ebx), "=c"(__ecx), "=d"(__edx) \
+      |           ^
+6 errors generated.
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/.toolchain/bin/aarch64-linux-android-gcc -pthread -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -Wstrict-prototypes -Wredundant-decls -Wall -Wundef -Wwrite-strings -Wmissing-prototypes -fno-strict-aliasing -fno-common -fwrapv -fPIC -DSDL_MAIN_HANDLED -O3 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/SDL2/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat -D__LIMBO_SDL_FORCE_HARDWARE_RENDERING__ -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DCONFIG_LINUX -D__ANDROID_HAS_SIGNAL__ -D__ANDROID_HAS_FS_IOC__ -D__ANDROID_HAS_SYS_GETTID__ -D__ANDROID_HAS_PARPORT__ -D__ANDROID_HAS_IEEE__ -D__ANDROID_HAS_STATVFS__ -D__ANDROID__HAS_PTHREAD_ATFORK_ -D__ANDROID_HAVE_STRCHRNUL__ -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_logutils.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_filesystem.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_qemu.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_macros.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat.h -Wno-string-plus-int -Wno-initializer-overrides -Wendif-labels -Wno-shift-negative-value -Wno-missing-include-dirs -Wempty-body -Wnested-externs -Wformat-security -Wformat-y2k -Winit-self -Wignored-qualifiers -Wold-style-definition -Wtype-limits -fstack-protector-strong -o config-temp/qemu-conf.exe config-temp/qemu-conf.c -g -shared -L/home/runner/work/limbo/limbo/limbo-android-lib/src/main/libs/arm64-v8a -lcompat-limbo -llog
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/.toolchain/bin/aarch64-linux-android-gcc -pthread -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -Wstrict-prototypes -Wredundant-decls -Wall -Wundef -Wwrite-strings -Wmissing-prototypes -fno-strict-aliasing -fno-common -fwrapv -fPIC -DSDL_MAIN_HANDLED -O3 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/SDL2/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat -D__LIMBO_SDL_FORCE_HARDWARE_RENDERING__ -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DCONFIG_LINUX -D__ANDROID_HAS_SIGNAL__ -D__ANDROID_HAS_FS_IOC__ -D__ANDROID_HAS_SYS_GETTID__ -D__ANDROID_HAS_PARPORT__ -D__ANDROID_HAS_IEEE__ -D__ANDROID_HAS_STATVFS__ -D__ANDROID__HAS_PTHREAD_ATFORK_ -D__ANDROID_HAVE_STRCHRNUL__ -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_logutils.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_filesystem.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_qemu.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_macros.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat.h -Wno-string-plus-int -Wno-initializer-overrides -Wendif-labels -Wno-shift-negative-value -Wno-missing-include-dirs -Wempty-body -Wnested-externs -Wformat-security -Wformat-y2k -Winit-self -Wignored-qualifiers -Wold-style-definition -Wtype-limits -fstack-protector-strong -o config-temp/qemu-conf.exe config-temp/qemu-conf.c -g -shared -L/home/runner/work/limbo/limbo/limbo-android-lib/src/main/libs/arm64-v8a -lcompat-limbo -llog
+config-temp/qemu-conf.c:4:7: error: call to undeclared function '__atomic_load_16'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]
+    4 |   y = __atomic_load_16(&x, 0);
+      |       ^
+config-temp/qemu-conf.c:5:3: error: call to undeclared function '__atomic_store_16'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]
+    5 |   __atomic_store_16(&x, y, 0);
+      |   ^
+config-temp/qemu-conf.c:6:3: error: call to undeclared function '__atomic_compare_exchange_16'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]
+    6 |   __atomic_compare_exchange_16(&x, &y, x, 0, 0, 0);
+      |   ^
+3 errors generated.
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/.toolchain/bin/aarch64-linux-android-gcc -pthread -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -Wstrict-prototypes -Wredundant-decls -Wall -Wundef -Wwrite-strings -Wmissing-prototypes -fno-strict-aliasing -fno-common -fwrapv -fPIC -DSDL_MAIN_HANDLED -O3 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/SDL2/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat -D__LIMBO_SDL_FORCE_HARDWARE_RENDERING__ -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DCONFIG_LINUX -D__ANDROID_HAS_SIGNAL__ -D__ANDROID_HAS_FS_IOC__ -D__ANDROID_HAS_SYS_GETTID__ -D__ANDROID_HAS_PARPORT__ -D__ANDROID_HAS_IEEE__ -D__ANDROID_HAS_STATVFS__ -D__ANDROID__HAS_PTHREAD_ATFORK_ -D__ANDROID_HAVE_STRCHRNUL__ -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_logutils.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_filesystem.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_qemu.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_macros.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat.h -Wno-string-plus-int -Wno-initializer-overrides -Wendif-labels -Wno-shift-negative-value -Wno-missing-include-dirs -Wempty-body -Wnested-externs -Wformat-security -Wformat-y2k -Winit-self -Wignored-qualifiers -Wold-style-definition -Wtype-limits -fstack-protector-strong -o config-temp/qemu-conf.exe config-temp/qemu-conf.c -g -shared -L/home/runner/work/limbo/limbo/limbo-android-lib/src/main/libs/arm64-v8a -lcompat-limbo -llog
+config-temp/qemu-conf.c:6:7: error: call to undeclared function '__atomic_load_8'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]
+    6 |   y = __atomic_load_8(&x, 0);
+      |       ^
+config-temp/qemu-conf.c:7:3: error: call to undeclared function '__atomic_store_8'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]
+    7 |   __atomic_store_8(&x, y, 0);
+      |   ^
+config-temp/qemu-conf.c:8:3: error: call to undeclared function '__atomic_compare_exchange_8'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]
+    8 |   __atomic_compare_exchange_8(&x, &y, x, 0, 0, 0);
+      |   ^
+config-temp/qemu-conf.c:9:3: error: call to undeclared function '__atomic_exchange_8'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]
+    9 |   __atomic_exchange_8(&x, y, 0);
+      |   ^
+config-temp/qemu-conf.c:10:3: error: call to undeclared function '__atomic_fetch_add_8'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]
+   10 |   __atomic_fetch_add_8(&x, y, 0);
+      |   ^
+5 errors generated.
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/.toolchain/bin/aarch64-linux-android-gcc -pthread -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -Wstrict-prototypes -Wredundant-decls -Wall -Wundef -Wwrite-strings -Wmissing-prototypes -fno-strict-aliasing -fno-common -fwrapv -fPIC -DSDL_MAIN_HANDLED -O3 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/SDL2/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat -D__LIMBO_SDL_FORCE_HARDWARE_RENDERING__ -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DCONFIG_LINUX -D__ANDROID_HAS_SIGNAL__ -D__ANDROID_HAS_FS_IOC__ -D__ANDROID_HAS_SYS_GETTID__ -D__ANDROID_HAS_PARPORT__ -D__ANDROID_HAS_IEEE__ -D__ANDROID_HAS_STATVFS__ -D__ANDROID__HAS_PTHREAD_ATFORK_ -D__ANDROID_HAVE_STRCHRNUL__ -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_logutils.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_filesystem.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_qemu.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_macros.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat.h -Wno-string-plus-int -Wno-initializer-overrides -Wendif-labels -Wno-shift-negative-value -Wno-missing-include-dirs -Wempty-body -Wnested-externs -Wformat-security -Wformat-y2k -Winit-self -Wignored-qualifiers -Wold-style-definition -Wtype-limits -fstack-protector-strong -o config-temp/qemu-conf.exe config-temp/qemu-conf.c -g -shared -L/home/runner/work/limbo/limbo/limbo-android-lib/src/main/libs/arm64-v8a -lcompat-limbo -llog
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/.toolchain/bin/aarch64-linux-android-gcc -pthread -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -Wstrict-prototypes -Wredundant-decls -Wall -Wundef -Wwrite-strings -Wmissing-prototypes -fno-strict-aliasing -fno-common -fwrapv -fPIC -DSDL_MAIN_HANDLED -O3 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/SDL2/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat -D__LIMBO_SDL_FORCE_HARDWARE_RENDERING__ -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DCONFIG_LINUX -D__ANDROID_HAS_SIGNAL__ -D__ANDROID_HAS_FS_IOC__ -D__ANDROID_HAS_SYS_GETTID__ -D__ANDROID_HAS_PARPORT__ -D__ANDROID_HAS_IEEE__ -D__ANDROID_HAS_STATVFS__ -D__ANDROID__HAS_PTHREAD_ATFORK_ -D__ANDROID_HAVE_STRCHRNUL__ -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_logutils.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_filesystem.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_qemu.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_macros.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat.h -Wno-string-plus-int -Wno-initializer-overrides -Wendif-labels -Wno-shift-negative-value -Wno-missing-include-dirs -Wempty-body -Wnested-externs -Wformat-security -Wformat-y2k -Winit-self -Wignored-qualifiers -Wold-style-definition -Wtype-limits -fstack-protector-strong -Werror -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/.toolchain/bin/aarch64-linux-android-gcc -pthread -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -Wstrict-prototypes -Wredundant-decls -Wall -Wundef -Wwrite-strings -Wmissing-prototypes -fno-strict-aliasing -fno-common -fwrapv -fPIC -DSDL_MAIN_HANDLED -O3 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/SDL2/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat -D__LIMBO_SDL_FORCE_HARDWARE_RENDERING__ -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DCONFIG_LINUX -D__ANDROID_HAS_SIGNAL__ -D__ANDROID_HAS_FS_IOC__ -D__ANDROID_HAS_SYS_GETTID__ -D__ANDROID_HAS_PARPORT__ -D__ANDROID_HAS_IEEE__ -D__ANDROID_HAS_STATVFS__ -D__ANDROID__HAS_PTHREAD_ATFORK_ -D__ANDROID_HAVE_STRCHRNUL__ -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_logutils.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_filesystem.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_qemu.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_macros.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat.h -Wno-string-plus-int -Wno-initializer-overrides -Wendif-labels -Wno-shift-negative-value -Wno-missing-include-dirs -Wempty-body -Wnested-externs -Wformat-security -Wformat-y2k -Winit-self -Wignored-qualifiers -Wold-style-definition -Wtype-limits -fstack-protector-strong -o config-temp/qemu-conf.exe config-temp/qemu-conf.c -g -shared -L/home/runner/work/limbo/limbo/limbo-android-lib/src/main/libs/arm64-v8a -lcompat-limbo -llog
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/.toolchain/bin/aarch64-linux-android-gcc -pthread -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -Wstrict-prototypes -Wredundant-decls -Wall -Wundef -Wwrite-strings -Wmissing-prototypes -fno-strict-aliasing -fno-common -fwrapv -fPIC -DSDL_MAIN_HANDLED -O3 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/SDL2/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat -D__LIMBO_SDL_FORCE_HARDWARE_RENDERING__ -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DCONFIG_LINUX -D__ANDROID_HAS_SIGNAL__ -D__ANDROID_HAS_FS_IOC__ -D__ANDROID_HAS_SYS_GETTID__ -D__ANDROID_HAS_PARPORT__ -D__ANDROID_HAS_IEEE__ -D__ANDROID_HAS_STATVFS__ -D__ANDROID__HAS_PTHREAD_ATFORK_ -D__ANDROID_HAVE_STRCHRNUL__ -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_logutils.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_filesystem.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_qemu.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_macros.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat.h -Wno-string-plus-int -Wno-initializer-overrides -Wendif-labels -Wno-shift-negative-value -Wno-missing-include-dirs -Wempty-body -Wnested-externs -Wformat-security -Wformat-y2k -Winit-self -Wignored-qualifiers -Wold-style-definition -Wtype-limits -fstack-protector-strong -o config-temp/qemu-conf.exe config-temp/qemu-conf.c -g -shared -L/home/runner/work/limbo/limbo/limbo-android-lib/src/main/libs/arm64-v8a -lcompat-limbo -llog
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/.toolchain/bin/aarch64-linux-android-gcc -pthread -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -Wstrict-prototypes -Wredundant-decls -Wall -Wundef -Wwrite-strings -Wmissing-prototypes -fno-strict-aliasing -fno-common -fwrapv -fPIC -DSDL_MAIN_HANDLED -O3 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/SDL2/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat -D__LIMBO_SDL_FORCE_HARDWARE_RENDERING__ -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DCONFIG_LINUX -D__ANDROID_HAS_SIGNAL__ -D__ANDROID_HAS_FS_IOC__ -D__ANDROID_HAS_SYS_GETTID__ -D__ANDROID_HAS_PARPORT__ -D__ANDROID_HAS_IEEE__ -D__ANDROID_HAS_STATVFS__ -D__ANDROID__HAS_PTHREAD_ATFORK_ -D__ANDROID_HAVE_STRCHRNUL__ -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_logutils.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_filesystem.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_qemu.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_macros.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat.h -Wno-string-plus-int -Wno-initializer-overrides -Wendif-labels -Wno-shift-negative-value -Wno-missing-include-dirs -Wempty-body -Wnested-externs -Wformat-security -Wformat-y2k -Winit-self -Wignored-qualifiers -Wold-style-definition -Wtype-limits -fstack-protector-strong -o config-temp/qemu-conf.exe config-temp/qemu-conf.c -g -shared -L/home/runner/work/limbo/limbo/limbo-android-lib/src/main/libs/arm64-v8a -lcompat-limbo -llog
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/.toolchain/bin/aarch64-linux-android-gcc -pthread -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -Wstrict-prototypes -Wredundant-decls -Wall -Wundef -Wwrite-strings -Wmissing-prototypes -fno-strict-aliasing -fno-common -fwrapv -fPIC -DSDL_MAIN_HANDLED -O3 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/SDL2/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat -D__LIMBO_SDL_FORCE_HARDWARE_RENDERING__ -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DCONFIG_LINUX -D__ANDROID_HAS_SIGNAL__ -D__ANDROID_HAS_FS_IOC__ -D__ANDROID_HAS_SYS_GETTID__ -D__ANDROID_HAS_PARPORT__ -D__ANDROID_HAS_IEEE__ -D__ANDROID_HAS_STATVFS__ -D__ANDROID__HAS_PTHREAD_ATFORK_ -D__ANDROID_HAVE_STRCHRNUL__ -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_logutils.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_filesystem.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_qemu.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_macros.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat.h -Wno-string-plus-int -Wno-initializer-overrides -Wendif-labels -Wno-shift-negative-value -Wno-missing-include-dirs -Wempty-body -Wnested-externs -Wformat-security -Wformat-y2k -Winit-self -Wignored-qualifiers -Wold-style-definition -Wtype-limits -fstack-protector-strong -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/.toolchain/bin/aarch64-linux-android-gcc -nostdlib -Wl,-r -Wl,--no-relax -o config-temp/qemu-conf.mo config-temp/qemu-conf.o
+ld.lld: error: -r and -pie may not be used together
+clang: error: linker command failed with exit code 1 (use -v to see invocation)
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/.toolchain/bin/aarch64-linux-android-gcc -nostdlib -Wl,-r -o config-temp/qemu-conf.mo config-temp/qemu-conf.o
+ld.lld: error: -r and -pie may not be used together
+clang: error: linker command failed with exit code 1 (use -v to see invocation)
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/.toolchain/bin/aarch64-linux-android-gcc -nostdlib -r -o config-temp/qemu-conf.mo config-temp/qemu-conf.o
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/.toolchain/bin/aarch64-linux-android-gcc -pthread -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -Wstrict-prototypes -Wredundant-decls -Wall -Wundef -Wwrite-strings -Wmissing-prototypes -fno-strict-aliasing -fno-common -fwrapv -fPIC -DSDL_MAIN_HANDLED -O3 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/SDL2/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat -D__LIMBO_SDL_FORCE_HARDWARE_RENDERING__ -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DCONFIG_LINUX -D__ANDROID_HAS_SIGNAL__ -D__ANDROID_HAS_FS_IOC__ -D__ANDROID_HAS_SYS_GETTID__ -D__ANDROID_HAS_PARPORT__ -D__ANDROID_HAS_IEEE__ -D__ANDROID_HAS_STATVFS__ -D__ANDROID__HAS_PTHREAD_ATFORK_ -D__ANDROID_HAVE_STRCHRNUL__ -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_logutils.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_filesystem.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_qemu.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat_macros.h -include /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/compat/limbo_compat.h -Wno-string-plus-int -Wno-initializer-overrides -Wendif-labels -Wno-shift-negative-value -Wno-missing-include-dirs -Wempty-body -Wnested-externs -Wformat-security -Wformat-y2k -Winit-self -Wignored-qualifiers -Wold-style-definition -Wtype-limits -fstack-protector-strong -o config-temp/qemu-conf.exe config-temp/qemu-conf.c -g -shared -L/home/runner/work/limbo/limbo/limbo-android-lib/src/main/libs/arm64-v8a -lcompat-limbo -llog
