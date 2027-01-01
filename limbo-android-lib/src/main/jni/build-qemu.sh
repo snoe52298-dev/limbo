@@ -327,7 +327,7 @@ build_291() {
         --extra-cflags="-fPIC -DSDL_MAIN_HANDLED -O3" \
         --extra-ldflags="-shared -L$LIBS_DIR -lcompat-limbo" )
     say "building qemu-system-x86_64 (2.9.1)"
-    make -C "$BUILD_291" -j "$JOBS" qemu-system-x86_64
+    make -C "$BUILD_291" -j "$JOBS" subdir-x86_64-softmmu
     install_lib "$BUILD_291/x86_64-softmmu/qemu-system-x86_64" \
         "libqemu291-system-x86_64.so"
 }
