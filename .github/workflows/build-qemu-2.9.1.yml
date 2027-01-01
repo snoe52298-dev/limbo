@@ -54,6 +54,10 @@ jobs:
         working-directory: ${{ env.JNI }}
         run: ./fetch-deps.sh 2>&1 | tee -a /tmp/build.log
 
+      - name: Pre-download glib meson subprojects (proxy-libintl, gvdb, ...)
+        working-directory: ${{ env.JNI }}/glib
+        run: meson subprojects download 2>&1 | tee -a /tmp/build.log
+
       - name: Build dependencies (make deps)
         working-directory: ${{ env.JNI }}
         run: make deps 2>&1 | tee -a /tmp/build.log
