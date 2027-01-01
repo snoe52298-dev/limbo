@@ -324,8 +324,8 @@ build_291() {
         --disable-gtk \
         --disable-vte \
         --disable-opengl \
-        --extra-cflags="-fPIC -DSDL_MAIN_HANDLED -O3 -I$JNI_ROOT/SDL2/include -I$JNI_ROOT/compat -D__LIMBO_SDL_FORCE_HARDWARE_RENDERING__" \
-        --extra-ldflags="-shared -L$LIBS_DIR -lcompat-limbo" )
+        --extra-cflags="-fPIC -DSDL_MAIN_HANDLED -O3 -I$JNI_ROOT/SDL2/include -I$JNI_ROOT/compat -D__LIMBO_SDL_FORCE_HARDWARE_RENDERING__ -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DCONFIG_LINUX -include $JNI_ROOT/compat/limbo_logutils.h -include $JNI_ROOT/compat/limbo_compat_filesystem.h -include $JNI_ROOT/compat/limbo_compat_qemu.h -include $JNI_ROOT/compat/limbo_compat_macros.h -include $JNI_ROOT/compat/limbo_compat.h" \
+        --extra-ldflags="-shared -L$LIBS_DIR -lcompat-limbo -llog" )
     say "building qemu-system-x86_64 (2.9.1)"
     make -C "$BUILD_291" -j "$JOBS" subdir-x86_64-softmmu
     install_lib "$BUILD_291/x86_64-softmmu/qemu-system-x86_64" \
