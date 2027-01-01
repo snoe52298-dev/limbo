@@ -1,0 +1,400 @@
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_render.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_drawpoint.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_render_sw.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_blendpoint.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_drawline.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_render_vita_gxm.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_render_vita_gxm_tools.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_render_vita_gxm_memory.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_crc32.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_rotate.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_render_gles2.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_crc16.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_getenv.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_iconv.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_qsort.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_malloc.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_mslibc.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_stdlib.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_strtokr.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_sysmutex.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_syscond.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_syssem.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_string.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_systls.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_systhread.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_thread.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_systimer.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_timer.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_blit.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_blendfillrect.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_blit_0.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_triangle.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_blit_copy.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_blit_1.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_RLEaccel.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_blit_A.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_clipboard.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_blit_slow.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_egl.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_blendline.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_fillrect.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_bmp.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_pixels.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_rect.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_stretch.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_vulkan_utils.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_androidclipboard.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_shape.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_surface.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_androidevents.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_androidgl.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_androidmessagebox.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_androidtouch.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_androidkeyboard.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_androidmouse.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_androidvulkan.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_androidvideo.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= yuv_rgb_sse.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= yuv_rgb_lsx.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_androidwindow.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_blit_N.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_test_assert.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_test_compare.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_test_font.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_test_crc32.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_yuv.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= yuv_rgb_std.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_video.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_test_imageFace.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_test_harness.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_test_imagePrimitivesBlend.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_test_imageBlit.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_test_imageBlitBlend.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_test_fuzzer.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_test_common.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_test_imagePrimitives.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_test_log.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_test_memory.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_test_md5.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : compat-SDL2-addons <= SDL_limboaudio.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : cpufeatures <= cpu-features.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_blit_auto.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : compat-SDL2-ext <= SDL_limbomouse.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : compat-SDL2-ext <= SDL_limboscreen.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : compat-limbo <= limbo_compat.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : SDL2 <= SDL_test_random.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : compat-limbo <= limbo_compat_qemu.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : compat-limbo <= limbo_compat_filesystem.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] StaticLibrary  : libcpufeatures.a
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] SharedLibrary  : libcompat-SDL2-addons.so
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Install        : libcompat-SDL2-addons.so => libs/arm64-v8a/libcompat-SDL2-addons.so
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile++      : compat-limbo <= limbo_compat_signals.cpp
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/..//jni/compat/limbo_compat_signals.cpp:43:13: warning: array designators are a C99 extension [-Wc99-designator]
+   43 |             [0] = 0,
+      |             ^~~
+1 warning generated.
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : compat-musl <= intl.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] SharedLibrary  : libSDL2.so
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : compat-limbo <= cpu-features.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] SharedLibrary  : libcompat-SDL2-ext.so
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Install        : libSDL2.so => libs/arm64-v8a/libSDL2.so
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : compat-musl <= iconv.c
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/..//jni/compat/musl/../musl/musl-locale/iconv.c:142:13: warning: operator '<<' has lower precedence than '+'; '+' will be evaluated first [-Wshift-op-parentheses]
+  142 |         return s[e]+0U<<24 | s[e^1]<<16 | s[e^2]<<8 | s[e^3];
+      |                ~~~~^~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/..//jni/compat/musl/../musl/musl-locale/iconv.c:142:13: note: place parentheses around the '+' expression to silence this warning
+  142 |         return s[e]+0U<<24 | s[e^1]<<16 | s[e^2]<<8 | s[e^3];
+      |                    ^  
+      |                (      )
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/..//jni/compat/musl/../musl/musl-locale/iconv.c:324:7: warning: adding 'unsigned int' to a string does not append to the string [-Wstring-plus-int]
+  320 |                                                 &(char *){"\303\212\314\204"
+      |                                                           ~~~~~~~~~~~~~~~~~~
+  321 |                                                 "\303\212\314\214"
+      |                                                 ~~~~~~~~~~~~~~~~~~
+  322 |                                                 "\303\252\314\204"
+      |                                                 ~~~~~~~~~~~~~~~~~~
+  323 |                                                 "\303\252\314\214"
+      |                                                 ~~~~~~~~~~~~~~~~~~
+  324 |                                                 +c%256}, &(size_t){4},
+      |                                                 ^~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/..//jni/compat/musl/../musl/musl-locale/iconv.c:324:7: note: use array indexing to silence this warning
+  320 |                                                 &(char *){"\303\212\314\204"
+      |                                                           
+      |                                                           &
+  321 |                                                 "\303\212\314\214"
+  322 |                                                 "\303\252\314\204"
+  323 |                                                 "\303\252\314\214"
+  324 |                                                 +c%256}, &(size_t){4},
+      |                                                 ^     
+      |                                                 [     ]
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/..//jni/compat/musl/../musl/musl-locale/iconv.c:372:20: warning: operator '<<' has lower precedence than '-'; '-' will be evaluated first [-Wshift-op-parentheses]
+  372 |                                 map[c*5/4+1]<<8-2*c%8 & 1023 ];
+      |                                             ~~~^~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/..//jni/compat/musl/../musl/musl-locale/iconv.c:372:20: note: place parentheses around the '-' expression to silence this warning
+  372 |                                 map[c*5/4+1]<<8-2*c%8 & 1023 ];
+      |                                                ^
+      |                                               (      )
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/..//jni/compat/musl/../musl/musl-locale/iconv.c:407:23: warning: operator '<<' has lower precedence than '-'; '-' will be evaluated first [-Wshift-op-parentheses]
+  407 |                                         tomap[c*5/4+1]<<8-2*c%8 & 1023 ]) {
+      |                                                       ~~~^~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/..//jni/compat/musl/../musl/musl-locale/iconv.c:407:23: note: place parentheses around the '-' expression to silence this warning
+  407 |                                         tomap[c*5/4+1]<<8-2*c%8 & 1023 ]) {
+      |                                                          ^
+      |                                                         (      )
+4 warnings generated.
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Install        : libcompat-SDL2-ext.so => libs/arm64-v8a/libcompat-SDL2-ext.so
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] SharedLibrary  : libcompat-limbo.so
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Compile        : limbo <= vm-executor-jni.c
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Install        : libcompat-limbo.so => libs/arm64-v8a/libcompat-limbo.so
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] SharedLibrary  : libcompat-musl.so
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Install        : libcompat-musl.so => libs/arm64-v8a/libcompat-musl.so
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] SharedLibrary  : liblimbo.so
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Install        : liblimbo.so => libs/arm64-v8a/liblimbo.so
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+mkdir -p ../libs/arm64-v8a && cp -f /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libglib-2.0.so /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libgobject-2.0.so /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libgio-2.0.so /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libgmodule-2.0.so /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libintl.so /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libpixman-1.so /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libslirp.so /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libepoxy.so ../libs/arm64-v8a/
+if [ -f /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/qemu/build/qemu-system-x86_64 ]; then cp -f /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/qemu/build/qemu-system-x86_64 ../libs/arm64-v8a/libqemu-system-x86_64.so && /opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-strip --strip-unneeded ../libs/arm64-v8a/libqemu-system-x86_64.so; else echo "qemu not built yet, skipping"; fi; if [ -f /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/qemu/build/qemu-system-aarch64 ]; then cp -f /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/qemu/build/qemu-system-aarch64 ../libs/arm64-v8a/libqemu-system-aarch64.so && /opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-strip --strip-unneeded ../libs/arm64-v8a/libqemu-system-aarch64.so; else echo "qemu aarch64 not built yet, skipping"; fi; if [ -f /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/qemu/build/accel/henge/libqemu-henge.so ]; then cp -f /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/qemu/build/accel/henge/libqemu-henge.so ../libs/arm64-v8a/libqemu-henge.so && /opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-strip --strip-unneeded ../libs/arm64-v8a/libqemu-henge.so; fi
+qemu not built yet, skipping
+qemu aarch64 not built yet, skipping
+downloading https://download.qemu.org/qemu-2.9.1.tar.xz
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 22.5M  100 22.5M    0     0  55.7M      0 --:--:-- --:--:-- --:--:-- 55.8M
+extracting qemu-2.9.1
+applying patches/qemu-2.9.1.patch (upstream Limbo port)
+patching file audio/audio.c
+patching file configure
+patching file exec.c
+patching file hw/display/vga.c
+patching file include/ui/console.h
+patching file kvm-all.c
+patching file Makefile
+patching file Makefile.target
+patching file monitor.c
+patching file slirp/misc.c
+patching file ui/console.c
+patching file ui/sdl2-2d.c
+patching file ui/sdl2.c
+patching file ui/vnc.c
+patching file util/qemu-openpty.c
+applying patches/qemu-2.9.1-limbo-arc.patch
+patching file Makefile.target
+patching file configure
+patching file disas/arm-a64.cc
+patching file ui/sdl2-2d.c
+configuring qemu-2.9.1 (out-of-tree objdir: build291)
+
+ERROR: "/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/.toolchain/bin/aarch64-linux-android-gcc" either does not exist or does not work
+
