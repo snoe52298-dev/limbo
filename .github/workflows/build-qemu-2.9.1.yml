@@ -47,6 +47,8 @@ jobs:
         run: |
           echo "NDK_ROOT=${{ steps.ndk.outputs.ndk-path }}" >> "$GITHUB_ENV"
           echo "PYTHON2=/usr/bin/python2.7" >> "$GITHUB_ENV"
+          # the meson/ninja dependency builds call <triple>29-clang by bare name
+          echo "${{ steps.ndk.outputs.ndk-path }}/toolchains/llvm/prebuilt/linux-x86_64/bin" >> "$GITHUB_PATH"
 
       - name: Fetch dependency sources (glib, pixman, libffi, SDL2)
         working-directory: ${{ env.JNI }}
