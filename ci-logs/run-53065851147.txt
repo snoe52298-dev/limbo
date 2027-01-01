@@ -1,0 +1,400 @@
+checking whether the -Werror option is usable... yes
+checking for GCC compatible visibility declarations... yes
+checking linker version script flag... unsupported
+checking for __attribute__((uninitialized))... yes
+checking for __assume()... no
+checking for __builtin_mul_overflow()... yes
+checking for __builtin_unreachable()... yes
+checking for assert.h... yes
+checking for limits.h... yes
+checking for sys/types.h... (cached) yes
+checking for sys/stat.h... (cached) yes
+checking for dirent.h... yes
+checking for windows.h... no
+checking for sys/wait.h... yes
+checking for an ANSI C-conforming const... yes
+checking for size_t... yes
+checking for memfd_create... no
+checking for mkostemp... yes
+checking for secure_getenv... no
+checking for setrlimit... yes
+checking for realpath... yes
+checking for zlib.h... yes
+checking for gzopen in -lz... yes
+checking for bzlib.h... no
+checking for libbz2... no
+checking whether Intel CET is enabled... no
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating libpcre2-8.pc
+config.status: creating libpcre2-16.pc
+config.status: creating libpcre2-32.pc
+config.status: creating libpcre2-posix.pc
+config.status: creating pcre2-config
+config.status: creating src/pcre2.h
+config.status: creating src/libpcre2-8.sym
+config.status: creating src/libpcre2-16.sym
+config.status: creating src/libpcre2-32.sym
+config.status: creating src/libpcre2-posix.sym
+config.status: creating src/config.h
+config.status: src/config.h is unchanged
+config.status: executing depfiles commands
+config.status: executing libtool commands
+config.status: executing script-chmod commands
+config.status: executing delete-old-chartables commands
+configure: WARNING: unrecognized options: --disable-pcre2grep, --disable-pcre2test
+
+pcre2-10.49 configuration summary:
+
+    Install prefix ..................... : /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix
+    C preprocessor ..................... : 
+    C compiler ......................... : /opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android29-clang
+    Linker ............................. : /opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/ld
+    C preprocessor flags ............... : 
+    C compiler flags ................... : -fPIC -O2 -fvisibility=hidden
+    Linker flags ....................... : -fuse-ld=lld
+    Extra libraries .................... : 
+
+    Build 8-bit pcre2 library .......... : yes
+    Build 16-bit pcre2 library ......... : no
+    Build 32-bit pcre2 library ......... : no
+    Include debugging code ............. : no
+    Enable JIT compiling support ....... : no
+    Use SELinux allocator in JIT ....... : no
+    Enable Unicode support ............. : yes
+    Newline char/sequence .............. : lf
+    \R matches only ANYCRLF ............ : no
+    \C is disabled ..................... : no
+    EBCDIC coding ...................... : no
+    EBCDIC code for NL ................. : n/a
+    EBCDIC coding ignoring compiler .... : no
+    Rebuild char tables ................ : no
+    Internal link size ................. : 2
+    Maximum variable lookbehind ........ : 255
+    Nested parentheses limit ........... : 250
+    Heap limit ......................... : 20000000 kibibytes
+    Match limit ........................ : 10000000
+    Match depth limit .................. : MATCH_LIMIT
+    Build shared libs .................. : no
+        with symbol versioning ......... : n/a
+    Build static libs .................. : yes
+    Enable JIT in pcre2grep ............ : no
+    Enable callouts in pcre2grep ....... : yes
+    Enable fork in pcre2grep callouts .. : yes
+    Initial buffer size for pcre2grep .. : 20480
+    Maximum buffer size for pcre2grep .. : 1048576
+    Link pcre2grep with libz ........... : no
+    Link pcre2grep with libbz2 ......... : no
+    Link pcre2test with libedit ........ : no
+    Link pcre2test with libreadline .... : no
+    Enable Valgrind support ............ : no
+    Code coverage ...................... : no
+    Fuzzer support ..................... : no
+    Differential fuzzer support ........ : no
+    Use %zu and %td .................... : auto
+
+make -C /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-pcre2 -j 8
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-pcre2'
+rm -f src/pcre2_chartables.c
+ln -s /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-pcre2/../pcre2/src/pcre2_chartables.c.dist /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-pcre2/src/pcre2_chartables.c
+make  all-am
+make[2]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-pcre2'
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/ctype.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/sys/cdefs.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/android/versioning.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/android/api-level.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/android/ndk-version.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/xlocale.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/limits.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/limits.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/float.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/linux/limits.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/bits/posix_limits.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/locale.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/stddef.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/__stddef_null.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/__stddef_ptrdiff_t.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/__stddef_size_t.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/__stddef_wchar_t.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/__stddef_max_align_t.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/__stddef_offsetof.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/stdio.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/sys/types.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/stdint.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/stdint.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/bits/wchar_limits.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/linux/types.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/aarch64-linux-android/asm/types.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/asm-generic/types.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/asm-generic/int-ll64.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/aarch64-linux-android/asm/bitsperlong.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/asm-generic/bitsperlong.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/linux/posix_types.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/linux/stddef.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/linux/compiler_types.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/linux/compiler.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/aarch64-linux-android/asm/posix_types.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/asm-generic/posix_types.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/bits/pthread_types.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/stdarg.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/__stdarg___gnuc_va_list.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/__stdarg_va_list.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/__stdarg_va_arg.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/__stdarg___va_copy.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/__stdarg_va_copy.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/bits/seek_constants.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/string.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/bits/strcasecmp.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/strings.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/stdlib.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/alloca.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/bits/wait.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/linux/wait.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/malloc.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/android/legacy_stdlib_inlines.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/errno.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/linux/errno.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/aarch64-linux-android/asm/errno.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/asm-generic/errno.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/asm-generic/errno-base.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/sys/stat.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/bits/timespec.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/linux/stat.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/sys/wait.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/sys/resource.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/linux/resource.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/linux/time_types.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/linux/time.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/aarch64-linux-android/asm/resource.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/asm-generic/resource.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/signal.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/aarch64-linux-android/asm/sigcontext.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/aarch64-linux-android/asm/sve_context.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/bits/signal_types.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/linux/signal.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/aarch64-linux-android/asm/signal.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/asm-generic/signal.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/asm-generic/signal-defs.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/aarch64-linux-android/asm/siginfo.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/asm-generic/siginfo.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/sys/ucontext.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/sys/user.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/bits/page_size.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/unistd.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/sys/select.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/bits/fcntl.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/bits/getentropy.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/bits/getopt.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/bits/ioctl.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/bits/lockf.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/bits/sysconf.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/android/legacy_unistd_inlines.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/19/include/inttypes.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/inttypes.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/dirent.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/time.h: Permission denied
+make[2]: stat: /root/android-sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/sys/time.h: Permission denied
+  CC       src/pcre2posix_test-pcre2posix_test.o
+  CC       src/pcre2grep-pcre2grep.o
+  CC       src/libpcre2_8_la-pcre2_auto_possess.lo
+  CC       src/libpcre2_8_la-pcre2_chkdint.lo
+  CC       src/libpcre2_8_la-pcre2_compile_cgroup.lo
+  CC       src/libpcre2_8_la-pcre2_compile.lo
+  CC       src/libpcre2_8_la-pcre2_compile_class.lo
+  CC       src/libpcre2_8_la-pcre2_config.lo
+  CC       src/libpcre2_8_la-pcre2_context.lo
+  CC       src/libpcre2_8_la-pcre2_convert.lo
+  CC       src/libpcre2_8_la-pcre2_dfa_match.lo
+  CC       src/libpcre2_8_la-pcre2_error.lo
+  CC       src/libpcre2_8_la-pcre2_extuni.lo
+  CC       src/libpcre2_8_la-pcre2_find_bracket.lo
+  CC       src/libpcre2_8_la-pcre2_jit_compile.lo
+  CC       src/libpcre2_8_la-pcre2_maketables.lo
+  CC       src/libpcre2_8_la-pcre2_match_data.lo
+  CC       src/libpcre2_8_la-pcre2_match.lo
+  CC       src/libpcre2_8_la-pcre2_match_next.lo
+  CC       src/libpcre2_8_la-pcre2_newline.lo
+  CC       src/libpcre2_8_la-pcre2_ord2utf.lo
+  CC       src/libpcre2_8_la-pcre2_pattern_info.lo
+  CC       src/libpcre2_8_la-pcre2_script_run.lo
+  CC       src/libpcre2_8_la-pcre2_serialize.lo
+  CC       src/libpcre2_8_la-pcre2_string_utils.lo
+  CC       src/libpcre2_8_la-pcre2_study.lo
+  CC       src/libpcre2_8_la-pcre2_substitute.lo
+  CC       src/libpcre2_8_la-pcre2_substring.lo
+  CC       src/libpcre2_8_la-pcre2_tables.lo
+  CC       src/libpcre2_8_la-pcre2_ucd.lo
+  CC       src/libpcre2_8_la-pcre2_valid_utf.lo
+  CC       src/libpcre2_8_la-pcre2_xclass.lo
+  CC       src/libpcre2_8_la-pcre2_chartables.lo
+  CC       src/pcre2test-pcre2test.o
+  CC       src/libpcre2_posix_la-pcre2posix.lo
+  CCLD     libpcre2-8.la
+  CCLD     libpcre2-posix.la
+  CCLD     pcre2grep
+  CCLD     pcre2test
+  CCLD     pcre2posix_test
+make[2]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-pcre2'
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-pcre2'
+make -C /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-pcre2 install
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-pcre2'
+make  install-am
+make[2]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-pcre2'
+make[3]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-pcre2'
+ /usr/bin/mkdir -p '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib'
+ /bin/bash ./libtool   --mode=install /usr/bin/install -c   libpcre2-8.la libpcre2-posix.la '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib'
+libtool: install: /usr/bin/install -c .libs/libpcre2-8.lai /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libpcre2-8.la
+libtool: install: /usr/bin/install -c .libs/libpcre2-posix.lai /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libpcre2-posix.la
+libtool: install: /usr/bin/install -c .libs/libpcre2-8.a /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libpcre2-8.a
+libtool: install: chmod 644 /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libpcre2-8.a
+libtool: install: /opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ranlib /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libpcre2-8.a
+libtool: install: /usr/bin/install -c .libs/libpcre2-posix.a /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libpcre2-posix.a
+libtool: install: chmod 644 /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libpcre2-posix.a
+libtool: install: /opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ranlib /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libpcre2-posix.a
+ /usr/bin/mkdir -p '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/bin'
+  /bin/bash ./libtool   --mode=install /usr/bin/install -c pcre2grep pcre2test '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/bin'
+libtool: install: /usr/bin/install -c pcre2grep /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/bin/pcre2grep
+libtool: install: /usr/bin/install -c pcre2test /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/bin/pcre2test
+ /usr/bin/mkdir -p '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/bin'
+ /usr/bin/install -c pcre2-config '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/bin'
+ /usr/bin/mkdir -p '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/doc/pcre2'
+ /usr/bin/install -c -m 644 ../pcre2/AUTHORS.md ../pcre2/COPYING ../pcre2/ChangeLog ../pcre2/LICENCE.md ../pcre2/NEWS ../pcre2/README ../pcre2/SECURITY.md ../pcre2/SUPPORT-LIFECYCLE.md ../pcre2/doc/pcre2.txt ../pcre2/doc/pcre2-config.txt ../pcre2/doc/pcre2grep.txt ../pcre2/doc/pcre2test.txt '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/doc/pcre2'
+ /usr/bin/mkdir -p '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/doc/pcre2/html'
+ /usr/bin/install -c -m 644 ../pcre2/doc/html/NON-AUTOTOOLS-BUILD.txt ../pcre2/doc/html/README.txt ../pcre2/doc/html/index.html ../pcre2/doc/html/pcre2-config.html ../pcre2/doc/html/pcre2.html ../pcre2/doc/html/pcre2_callout_enumerate.html ../pcre2/doc/html/pcre2_code_copy.html ../pcre2/doc/html/pcre2_code_copy_with_tables.html ../pcre2/doc/html/pcre2_code_free.html ../pcre2/doc/html/pcre2_compile.html ../pcre2/doc/html/pcre2_compile_context_copy.html ../pcre2/doc/html/pcre2_compile_context_create.html ../pcre2/doc/html/pcre2_compile_context_free.html ../pcre2/doc/html/pcre2_config.html ../pcre2/doc/html/pcre2_convert_context_copy.html ../pcre2/doc/html/pcre2_convert_context_create.html ../pcre2/doc/html/pcre2_convert_context_free.html ../pcre2/doc/html/pcre2_converted_pattern_free.html ../pcre2/doc/html/pcre2_dfa_match.html ../pcre2/doc/html/pcre2_general_context_copy.html ../pcre2/doc/html/pcre2_general_context_create.html ../pcre2/doc/html/pcre2_general_context_free.html ../pcre2/doc/html/pcre2_get_error_message.html ../pcre2/doc/html/pcre2_get_mark.html ../pcre2/doc/html/pcre2_get_match_data_heapframes_size.html ../pcre2/doc/html/pcre2_get_match_data_size.html ../pcre2/doc/html/pcre2_get_ovector_count.html ../pcre2/doc/html/pcre2_get_ovector_pointer.html ../pcre2/doc/html/pcre2_get_startchar.html ../pcre2/doc/html/pcre2_jit_compile.html ../pcre2/doc/html/pcre2_jit_free_unused_memory.html ../pcre2/doc/html/pcre2_jit_match.html ../pcre2/doc/html/pcre2_jit_stack_assign.html ../pcre2/doc/html/pcre2_jit_stack_create.html ../pcre2/doc/html/pcre2_jit_stack_free.html ../pcre2/doc/html/pcre2_maketables.html ../pcre2/doc/html/pcre2_maketables_free.html ../pcre2/doc/html/pcre2_match.html ../pcre2/doc/html/pcre2_match_context_copy.html ../pcre2/doc/html/pcre2_match_context_create.html '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/doc/pcre2/html'
+ /usr/bin/install -c -m 644 ../pcre2/doc/html/pcre2_match_context_free.html ../pcre2/doc/html/pcre2_match_data_create.html ../pcre2/doc/html/pcre2_match_data_create_from_pattern.html ../pcre2/doc/html/pcre2_match_data_free.html ../pcre2/doc/html/pcre2_next_match.html ../pcre2/doc/html/pcre2_pattern_convert.html ../pcre2/doc/html/pcre2_pattern_info.html ../pcre2/doc/html/pcre2_serialize_decode.html ../pcre2/doc/html/pcre2_serialize_encode.html ../pcre2/doc/html/pcre2_serialize_free.html ../pcre2/doc/html/pcre2_serialize_get_number_of_codes.html ../pcre2/doc/html/pcre2_set_bsr.html ../pcre2/doc/html/pcre2_set_callout.html ../pcre2/doc/html/pcre2_set_character_tables.html ../pcre2/doc/html/pcre2_set_compile_extra_options.html ../pcre2/doc/html/pcre2_set_compile_recursion_guard.html ../pcre2/doc/html/pcre2_set_depth_limit.html ../pcre2/doc/html/pcre2_set_glob_escape.html ../pcre2/doc/html/pcre2_set_glob_separator.html ../pcre2/doc/html/pcre2_set_heap_limit.html ../pcre2/doc/html/pcre2_set_match_limit.html ../pcre2/doc/html/pcre2_set_max_pattern_compiled_length.html ../pcre2/doc/html/pcre2_set_max_pattern_length.html ../pcre2/doc/html/pcre2_set_max_varlookbehind.html ../pcre2/doc/html/pcre2_set_offset_limit.html ../pcre2/doc/html/pcre2_set_optimize.html ../pcre2/doc/html/pcre2_set_newline.html ../pcre2/doc/html/pcre2_set_parens_nest_limit.html ../pcre2/doc/html/pcre2_set_recursion_limit.html ../pcre2/doc/html/pcre2_set_recursion_memory_management.html ../pcre2/doc/html/pcre2_set_substitute_callout.html ../pcre2/doc/html/pcre2_set_substitute_case_callout.html ../pcre2/doc/html/pcre2_substitute.html ../pcre2/doc/html/pcre2_substring_copy_byname.html ../pcre2/doc/html/pcre2_substring_copy_bynumber.html ../pcre2/doc/html/pcre2_substring_free.html ../pcre2/doc/html/pcre2_substring_get_byname.html ../pcre2/doc/html/pcre2_substring_get_bynumber.html ../pcre2/doc/html/pcre2_substring_length_byname.html ../pcre2/doc/html/pcre2_substring_length_bynumber.html '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/doc/pcre2/html'
+ /usr/bin/install -c -m 644 ../pcre2/doc/html/pcre2_substring_list_free.html ../pcre2/doc/html/pcre2_substring_list_get.html ../pcre2/doc/html/pcre2_substring_nametable_scan.html ../pcre2/doc/html/pcre2_substring_number_from_name.html ../pcre2/doc/html/pcre2api.html ../pcre2/doc/html/pcre2build.html ../pcre2/doc/html/pcre2callout.html ../pcre2/doc/html/pcre2compat.html ../pcre2/doc/html/pcre2convert.html ../pcre2/doc/html/pcre2demo.html ../pcre2/doc/html/pcre2grep.html ../pcre2/doc/html/pcre2jit.html ../pcre2/doc/html/pcre2limits.html ../pcre2/doc/html/pcre2matching.html ../pcre2/doc/html/pcre2partial.html ../pcre2/doc/html/pcre2pattern.html ../pcre2/doc/html/pcre2perform.html ../pcre2/doc/html/pcre2posix.html ../pcre2/doc/html/pcre2sample.html ../pcre2/doc/html/pcre2serialize.html ../pcre2/doc/html/pcre2syntax.html ../pcre2/doc/html/pcre2test.html ../pcre2/doc/html/pcre2unicode.html '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/doc/pcre2/html'
+ /usr/bin/mkdir -p '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include'
+ /usr/bin/install -c -m 644 ../pcre2/src/pcre2posix.h '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include'
+ /usr/bin/mkdir -p '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/man/man1'
+ /usr/bin/install -c -m 644 ../pcre2/doc/pcre2-config.1 ../pcre2/doc/pcre2grep.1 ../pcre2/doc/pcre2test.1 '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/man/man1'
+ /usr/bin/mkdir -p '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/man/man3'
+ /usr/bin/install -c -m 644 ../pcre2/doc/pcre2.3 ../pcre2/doc/pcre2_callout_enumerate.3 ../pcre2/doc/pcre2_code_copy.3 ../pcre2/doc/pcre2_code_copy_with_tables.3 ../pcre2/doc/pcre2_code_free.3 ../pcre2/doc/pcre2_compile.3 ../pcre2/doc/pcre2_compile_context_copy.3 ../pcre2/doc/pcre2_compile_context_create.3 ../pcre2/doc/pcre2_compile_context_free.3 ../pcre2/doc/pcre2_config.3 ../pcre2/doc/pcre2_convert_context_copy.3 ../pcre2/doc/pcre2_convert_context_create.3 ../pcre2/doc/pcre2_convert_context_free.3 ../pcre2/doc/pcre2_converted_pattern_free.3 ../pcre2/doc/pcre2_dfa_match.3 ../pcre2/doc/pcre2_general_context_copy.3 ../pcre2/doc/pcre2_general_context_create.3 ../pcre2/doc/pcre2_general_context_free.3 ../pcre2/doc/pcre2_get_error_message.3 ../pcre2/doc/pcre2_get_mark.3 ../pcre2/doc/pcre2_get_match_data_heapframes_size.3 ../pcre2/doc/pcre2_get_match_data_size.3 ../pcre2/doc/pcre2_get_ovector_count.3 ../pcre2/doc/pcre2_get_ovector_pointer.3 ../pcre2/doc/pcre2_get_startchar.3 ../pcre2/doc/pcre2_jit_compile.3 ../pcre2/doc/pcre2_jit_free_unused_memory.3 ../pcre2/doc/pcre2_jit_match.3 ../pcre2/doc/pcre2_jit_stack_assign.3 ../pcre2/doc/pcre2_jit_stack_create.3 ../pcre2/doc/pcre2_jit_stack_free.3 ../pcre2/doc/pcre2_maketables.3 ../pcre2/doc/pcre2_maketables_free.3 ../pcre2/doc/pcre2_match.3 ../pcre2/doc/pcre2_match_context_copy.3 ../pcre2/doc/pcre2_match_context_create.3 ../pcre2/doc/pcre2_match_context_free.3 ../pcre2/doc/pcre2_match_data_create.3 ../pcre2/doc/pcre2_match_data_create_from_pattern.3 ../pcre2/doc/pcre2_match_data_free.3 '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/man/man3'
+ /usr/bin/install -c -m 644 ../pcre2/doc/pcre2_next_match.3 ../pcre2/doc/pcre2_pattern_convert.3 ../pcre2/doc/pcre2_pattern_info.3 ../pcre2/doc/pcre2_serialize_decode.3 ../pcre2/doc/pcre2_serialize_encode.3 ../pcre2/doc/pcre2_serialize_free.3 ../pcre2/doc/pcre2_serialize_get_number_of_codes.3 ../pcre2/doc/pcre2_set_bsr.3 ../pcre2/doc/pcre2_set_callout.3 ../pcre2/doc/pcre2_set_character_tables.3 ../pcre2/doc/pcre2_set_compile_extra_options.3 ../pcre2/doc/pcre2_set_compile_recursion_guard.3 ../pcre2/doc/pcre2_set_depth_limit.3 ../pcre2/doc/pcre2_set_glob_escape.3 ../pcre2/doc/pcre2_set_glob_separator.3 ../pcre2/doc/pcre2_set_heap_limit.3 ../pcre2/doc/pcre2_set_match_limit.3 ../pcre2/doc/pcre2_set_max_pattern_compiled_length.3 ../pcre2/doc/pcre2_set_max_pattern_length.3 ../pcre2/doc/pcre2_set_max_varlookbehind.3 ../pcre2/doc/pcre2_set_offset_limit.3 ../pcre2/doc/pcre2_set_optimize.3 ../pcre2/doc/pcre2_set_newline.3 ../pcre2/doc/pcre2_set_parens_nest_limit.3 ../pcre2/doc/pcre2_set_recursion_limit.3 ../pcre2/doc/pcre2_set_recursion_memory_management.3 ../pcre2/doc/pcre2_set_substitute_callout.3 ../pcre2/doc/pcre2_set_substitute_case_callout.3 ../pcre2/doc/pcre2_substitute.3 ../pcre2/doc/pcre2_substring_copy_byname.3 ../pcre2/doc/pcre2_substring_copy_bynumber.3 ../pcre2/doc/pcre2_substring_free.3 ../pcre2/doc/pcre2_substring_get_byname.3 ../pcre2/doc/pcre2_substring_get_bynumber.3 ../pcre2/doc/pcre2_substring_length_byname.3 ../pcre2/doc/pcre2_substring_length_bynumber.3 ../pcre2/doc/pcre2_substring_list_free.3 ../pcre2/doc/pcre2_substring_list_get.3 ../pcre2/doc/pcre2_substring_nametable_scan.3 ../pcre2/doc/pcre2_substring_number_from_name.3 '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/man/man3'
+ /usr/bin/install -c -m 644 ../pcre2/doc/pcre2api.3 ../pcre2/doc/pcre2build.3 ../pcre2/doc/pcre2callout.3 ../pcre2/doc/pcre2compat.3 ../pcre2/doc/pcre2convert.3 ../pcre2/doc/pcre2demo.3 ../pcre2/doc/pcre2jit.3 ../pcre2/doc/pcre2limits.3 ../pcre2/doc/pcre2matching.3 ../pcre2/doc/pcre2partial.3 ../pcre2/doc/pcre2pattern.3 ../pcre2/doc/pcre2perform.3 ../pcre2/doc/pcre2posix.3 ../pcre2/doc/pcre2sample.3 ../pcre2/doc/pcre2serialize.3 ../pcre2/doc/pcre2syntax.3 ../pcre2/doc/pcre2unicode.3 '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/man/man3'
+ /usr/bin/mkdir -p '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include'
+ /usr/bin/install -c -m 644 src/pcre2.h '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include'
+ /usr/bin/mkdir -p '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/pkgconfig'
+ /usr/bin/install -c -m 644 libpcre2-8.pc libpcre2-posix.pc '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/pkgconfig'
+make[3]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-pcre2'
+make[2]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-pcre2'
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-pcre2'
+PATH=/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin:$PATH PKG_CONFIG_PATH=/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/pkgconfig PKG_CONFIG_LIBDIR=/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/pkgconfig meson setup /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-pixman /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/pixman \
+	--cross-file /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/android-config/meson-cross-android-arm64.ini --prefix=/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix --default-library=shared --buildtype=release -Dtests=disabled -Ddemos=disabled -Dgtk=disabled -Dlibpng=disabled -Dopenmp=disabled -Dmmx=disabled -Dsse2=disabled -Dssse3=disabled -Dvmx=disabled -Dloongson-mmi=disabled -Dmips-dspr2=disabled -Drvv=disabled -Dgnu-inline-asm=disabled -Dneon=disabled -Darm-simd=disabled -Da64-neon=enabled \
+	|| PATH=/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin:$PATH PKG_CONFIG_PATH=/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/pkgconfig PKG_CONFIG_LIBDIR=/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/pkgconfig meson setup --reconfigure /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-pixman /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/pixman \
+	--cross-file /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/android-config/meson-cross-android-arm64.ini --prefix=/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix --default-library=shared --buildtype=release -Dtests=disabled -Ddemos=disabled -Dgtk=disabled -Dlibpng=disabled -Dopenmp=disabled -Dmmx=disabled -Dsse2=disabled -Dssse3=disabled -Dvmx=disabled -Dloongson-mmi=disabled -Dmips-dspr2=disabled -Drvv=disabled -Dgnu-inline-asm=disabled -Dneon=disabled -Darm-simd=disabled -Da64-neon=enabled
+The Meson build system
+Version: 1.13.1
+Source dir: /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/pixman
+Build dir: /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-pixman
+Build type: cross build
+Project name: pixman
+Project version: 0.46.4
+Cross compiler sanity tests disabled via the cross file.
+C compiler for the host machine: aarch64-linux-android29-clang (clang 19.0.1 "Android (13624864, +pgo, +bolt, +lto, +mlgo, based on r530567e) clang version 19.0.1 (https://android.googlesource.com/toolchain/llvm-project 97a699bf4812a18fb657c2779f5296a4ab2694d2)")
+C linker for the host machine: aarch64-linux-android29-clang ld.lld 19.0.1
+C compiler for the build machine: cc (gcc 11.4.0 "cc (Ubuntu 11.4.0-1ubuntu1~22.04.4) 11.4.0")
+C linker for the build machine: cc ld.lld 19.0.1
+Build machine cpu family: x86_64
+Build machine cpu: x86_64
+Host machine cpu family: aarch64
+Host machine cpu: aarch64
+Target machine cpu family: aarch64
+Target machine cpu: aarch64
+Compiler for C supports arguments -Wdeclaration-after-statement: YES 
+Compiler for C supports arguments -fno-strict-aliasing: YES 
+Compiler for C supports arguments -fvisibility=hidden: YES 
+Compiler for C supports arguments -Wundef: YES 
+Compiler for C supports arguments -ftrapping-math: YES 
+Compiler for C supports arguments -Wunused-local-typedefs: YES 
+Checking if "test for ASM .func directive" compiles: NO 
+Checking if "test for ASM .syntax unified directive" compiles: NO 
+Checking if "test for ASM leading underscore" links: NO 
+Checking if "NEON A64 Intrinsic Support" compiles: YES 
+Dependency openmp for host machine skipped: feature openmp disabled
+Found pkg-config: YES (/usr/bin/pkg-config) 0.29.2
+Found CMake: NO
+Run-time dependency gtk+-3.0 found: NO  (tried pkg-config and cmake)
+Run-time dependency glib-2.0 found: YES 2.90.1
+Library m found: YES
+Run-time dependency threads found: YES
+Has header "pthread.h" : YES 
+Checking for function "sigaction" : YES 
+Checking for function "alarm" : YES 
+Checking for function "mprotect" : YES 
+Checking for function "getpagesize" : YES 
+Checking for function "mmap" : YES 
+Checking for function "getisax" : NO 
+Checking for function "gettimeofday" : YES 
+Checking for function "posix_memalign" : YES 
+Checking for function "feenableexcept" with dependency -lm: YES 
+Header "fenv.h" has symbol "FE_DIVBYZERO" : YES 
+Check usable header "sys/mman.h" : YES 
+Check usable header "fenv.h" : YES 
+Check usable header "unistd.h" : YES 
+Checking if "TLS via __thread" compiles: YES 
+Checking if "__attribute__((constructor))" links: YES 
+Checking if "__attribute__((destructor))" links: YES 
+Checking if "Has float128 support" links: NO 
+Checking for function "clz" : YES 
+Checking if "Support for GCC vector extensions" links: YES 
+Checking for size of "long" : 8 
+Configuring pixman-config.h using configuration
+Configuring pixman-version.h using configuration
+Compiler for C supports function attribute dllexport: NO 
+Found pkg-config: YES (/usr/bin/pkg-config) 0.29.2
+Build targets in project: 2
+
+pixman 0.46.4
+
+  User defined options
+    Cross files    : /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/android-config/meson-cross-android-arm64.ini
+    a64-neon       : enabled
+    arm-simd       : disabled
+    buildtype      : release
+    default_library: shared
+    demos          : disabled
+    gnu-inline-asm : disabled
+    gtk            : disabled
+    libpng         : disabled
+    loongson-mmi   : disabled
+    mips-dspr2     : disabled
+    mmx            : disabled
+    neon           : disabled
+    openmp         : disabled
+    prefix         : /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix
+    rvv            : disabled
+    sse2           : disabled
+    ssse3          : disabled
+    tests          : disabled
+    vmx            : disabled
+
+Found ninja-1.13.2 at /usr/local/bin/ninja
+ninja -C /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-pixman install
+ninja: Entering directory `/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-pixman'
+[1/38] Compiling C object pixman/libpixman-arm-neon.a.p/pixman-arm-neon.c.o
+FAILED: [code=127] pixman/libpixman-arm-neon.a.p/pixman-arm-neon.c.o 
+aarch64-linux-android29-clang -Ipixman/libpixman-arm-neon.a.p -Ipixman -I../pixman/pixman -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O3 -Wdeclaration-after-statement -fno-strict-aliasing -fvisibility=hidden -Wundef -ftrapping-math -Wno-unused-local-typedefs -DHAVE_CONFIG_H -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DSDL_MAIN_HANDLED -fPIC -O3 -mtune=cortex-a76 -fno-plt -fomit-frame-pointer -fPIC -MD -MQ pixman/libpixman-arm-neon.a.p/pixman-arm-neon.c.o -MF pixman/libpixman-arm-neon.a.p/pixman-arm-neon.c.o.d -o pixman/libpixman-arm-neon.a.p/pixman-arm-neon.c.o -c ../pixman/pixman/pixman-arm-neon.c
+/bin/sh: 1: aarch64-linux-android29-clang: not found
+[2/38] Compiling C object pixman/libpixman-arm-neon.a.p/pixman-arma64-neon-asm.S.o
+FAILED: [code=127] pixman/libpixman-arm-neon.a.p/pixman-arma64-neon-asm.S.o 
+aarch64-linux-android29-clang -Ipixman/libpixman-arm-neon.a.p -Ipixman -I../pixman/pixman -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O3 -Wdeclaration-after-statement -fno-strict-aliasing -fvisibility=hidden -Wundef -ftrapping-math -Wno-unused-local-typedefs -DHAVE_CONFIG_H -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DSDL_MAIN_HANDLED -fPIC -O3 -mtune=cortex-a76 -fno-plt -fomit-frame-pointer -fPIC -MD -MQ pixman/libpixman-arm-neon.a.p/pixman-arma64-neon-asm.S.o -MF pixman/libpixman-arm-neon.a.p/pixman-arma64-neon-asm.S.o.d -o pixman/libpixman-arm-neon.a.p/pixman-arma64-neon-asm.S.o -c ../pixman/pixman/pixman-arma64-neon-asm.S
+/bin/sh: 1: aarch64-linux-android29-clang: not found
+[3/38] Compiling C object pixman/libpixman-arm-neon.a.p/pixman-arma64-neon-asm-bilinear.S.o
+FAILED: [code=127] pixman/libpixman-arm-neon.a.p/pixman-arma64-neon-asm-bilinear.S.o 
+aarch64-linux-android29-clang -Ipixman/libpixman-arm-neon.a.p -Ipixman -I../pixman/pixman -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O3 -Wdeclaration-after-statement -fno-strict-aliasing -fvisibility=hidden -Wundef -ftrapping-math -Wno-unused-local-typedefs -DHAVE_CONFIG_H -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DSDL_MAIN_HANDLED -fPIC -O3 -mtune=cortex-a76 -fno-plt -fomit-frame-pointer -fPIC -MD -MQ pixman/libpixman-arm-neon.a.p/pixman-arma64-neon-asm-bilinear.S.o -MF pixman/libpixman-arm-neon.a.p/pixman-arma64-neon-asm-bilinear.S.o.d -o pixman/libpixman-arm-neon.a.p/pixman-arma64-neon-asm-bilinear.S.o -c ../pixman/pixman/pixman-arma64-neon-asm-bilinear.S
+/bin/sh: 1: aarch64-linux-android29-clang: not found
+[4/38] Compiling C object pixman/libpixman-1.so.p/pixman.c.o
+FAILED: [code=127] pixman/libpixman-1.so.p/pixman.c.o 
+aarch64-linux-android29-clang -Ipixman/libpixman-1.so.p -Ipixman -I../pixman/pixman -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O3 -Wdeclaration-after-statement -fno-strict-aliasing -fvisibility=hidden -Wundef -ftrapping-math -Wno-unused-local-typedefs -DHAVE_CONFIG_H -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DSDL_MAIN_HANDLED -fPIC -O3 -mtune=cortex-a76 -fno-plt -fomit-frame-pointer -fPIC -pthread -MD -MQ pixman/libpixman-1.so.p/pixman.c.o -MF pixman/libpixman-1.so.p/pixman.c.o.d -o pixman/libpixman-1.so.p/pixman.c.o -c ../pixman/pixman/pixman.c
+/bin/sh: 1: aarch64-linux-android29-clang: not found
+[5/38] Compiling C object pixman/libpixman-1.so.p/pixman-access.c.o
+FAILED: [code=127] pixman/libpixman-1.so.p/pixman-access.c.o 
+aarch64-linux-android29-clang -Ipixman/libpixman-1.so.p -Ipixman -I../pixman/pixman -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O3 -Wdeclaration-after-statement -fno-strict-aliasing -fvisibility=hidden -Wundef -ftrapping-math -Wno-unused-local-typedefs -DHAVE_CONFIG_H -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DSDL_MAIN_HANDLED -fPIC -O3 -mtune=cortex-a76 -fno-plt -fomit-frame-pointer -fPIC -pthread -MD -MQ pixman/libpixman-1.so.p/pixman-access.c.o -MF pixman/libpixman-1.so.p/pixman-access.c.o.d -o pixman/libpixman-1.so.p/pixman-access.c.o -c ../pixman/pixman/pixman-access.c
+/bin/sh: 1: aarch64-linux-android29-clang: not found
+[6/38] Compiling C object pixman/libpixman-1.so.p/pixman-access-accessors.c.o
+FAILED: [code=127] pixman/libpixman-1.so.p/pixman-access-accessors.c.o 
+aarch64-linux-android29-clang -Ipixman/libpixman-1.so.p -Ipixman -I../pixman/pixman -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O3 -Wdeclaration-after-statement -fno-strict-aliasing -fvisibility=hidden -Wundef -ftrapping-math -Wno-unused-local-typedefs -DHAVE_CONFIG_H -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DSDL_MAIN_HANDLED -fPIC -O3 -mtune=cortex-a76 -fno-plt -fomit-frame-pointer -fPIC -pthread -MD -MQ pixman/libpixman-1.so.p/pixman-access-accessors.c.o -MF pixman/libpixman-1.so.p/pixman-access-accessors.c.o.d -o pixman/libpixman-1.so.p/pixman-access-accessors.c.o -c ../pixman/pixman/pixman-access-accessors.c
+/bin/sh: 1: aarch64-linux-android29-clang: not found
+ninja: build stopped: subcommand failed.
+make: *** [Makefile:235: deps-pixman] Error 127
