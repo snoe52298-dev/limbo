@@ -1,0 +1,400 @@
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/stdint.h:189:27: note: expanded from macro 'INT64_MAX'
+  189 | #define INT64_MAX        (INT64_C(9223372036854775807))
+      |                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/stdint.h:142:27: note: expanded from macro 'INT64_C'
+  142 | #  define INT64_C(c)      c ## L
+      |                           ^~~~~~
+<scratch space>:56:1: note: expanded from here
+   56 | 9223372036854775807L
+      | ^~~~~~~~~~~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/gmacros.h:978:23: note: expanded from macro 'MIN'
+  978 | #define MIN(a, b)  (((a) < (b)) ? (a) : (b))
+      |                       ^  ~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/gmacros.h:975:42: note: expanded from macro 'MAX'
+  975 | #define MAX(a, b)  (((a) > (b)) ? (a) : (b))
+      |                                          ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/migration/migration.c:1333:24: warning: implicit conversion from 'long' to 'double' changes value from 9223372036854775807 to 9223372036854775808 [-Wimplicit-const-int-float-conversion]
+ 1333 |     value = MAX(0, MIN(INT64_MAX, value));
+      |           ~            ^~~~~~~~~
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/stdint.h:189:27: note: expanded from macro 'INT64_MAX'
+  189 | #define INT64_MAX        (INT64_C(9223372036854775807))
+      |                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/stdint.h:142:27: note: expanded from macro 'INT64_C'
+  142 | #  define INT64_C(c)      c ## L
+      |                           ^~~~~~
+<scratch space>:56:1: note: expanded from here
+   56 | 9223372036854775807L
+      | ^~~~~~~~~~~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/gmacros.h:978:36: note: expanded from macro 'MIN'
+  978 | #define MIN(a, b)  (((a) < (b)) ? (a) : (b))
+      |                                    ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/gmacros.h:975:42: note: expanded from macro 'MAX'
+  975 | #define MAX(a, b)  (((a) > (b)) ? (a) : (b))
+      |                                          ^
+  CC      migration/tls.o
+  CC      migration/colo-comm.o
+  CC      migration/colo.o
+  CC      migration/colo-failover.o
+  CC      migration/vmstate.o
+  CC      migration/qemu-file.o
+4 warnings generated.
+  CC      migration/qemu-file-channel.o
+  CC      migration/xbzrle.o
+  CC      migration/postcopy-ram.o
+  CC      migration/qjson.o
+  CC      migration/block.o
+  CC      net/net.o
+  CC      net/queue.o
+  CC      net/checksum.o
+  CC      net/util.o
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/net/checksum.c:172:23: warning: variable 'buf_off' set but not used [-Wunused-but-set-variable]
+  172 |     size_t iovec_off, buf_off;
+      |                       ^
+  CC      net/hub.o
+  CC      net/socket.o
+1 warning generated.
+  CC      net/dump.o
+  CC      net/eth.o
+  CC      net/l2tpv3.o
+  CC      net/tap.o
+  CC      net/vhost-user.o
+  CC      net/tap-linux.o
+  CC      net/slirp.o
+  CC      net/filter.o
+  CC      net/filter-buffer.o
+  CC      net/filter-mirror.o
+  CC      net/colo-compare.o
+  CC      net/colo.o
+  CC      net/filter-rewriter.o
+  CC      net/filter-replay.o
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/net/colo.c:160:17: warning: 'g_memdup' is deprecated: Use 'g_memdup2' instead [-Wdeprecated-declarations]
+  160 |     pkt->data = g_memdup(data, size);
+      |                 ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/gstrfuncs.h:337:1: note: 'g_memdup' has been explicitly marked deprecated here
+  337 | GLIB_DEPRECATED_IN_2_68_FOR (g_memdup2)
+      | ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/glib-visibility.h:752:40: note: expanded from macro 'GLIB_DEPRECATED_IN_2_68_FOR'
+  752 | #define GLIB_DEPRECATED_IN_2_68_FOR(f) GLIB_DEPRECATED_FOR (f)
+      |                                        ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/glib-visibility.h:31:32: note: expanded from macro 'GLIB_DEPRECATED_FOR'
+   31 | #define GLIB_DEPRECATED_FOR(f) G_DEPRECATED_FOR(f) _GLIB_EXTERN
+      |                                ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/gmacros.h:1313:44: note: expanded from macro 'G_DEPRECATED_FOR'
+ 1313 | #define G_DEPRECATED_FOR(f) __attribute__((__deprecated__("Use '" #f "' instead")))
+      |                                            ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/net/colo.c:191:34: warning: 'g_memdup' is deprecated: Use 'g_memdup2' instead [-Wdeprecated-declarations]
+  191 |         ConnectionKey *new_key = g_memdup(key, sizeof(*key));
+      |                                  ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/gstrfuncs.h:337:1: note: 'g_memdup' has been explicitly marked deprecated here
+  337 | GLIB_DEPRECATED_IN_2_68_FOR (g_memdup2)
+      | ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/glib-visibility.h:752:40: note: expanded from macro 'GLIB_DEPRECATED_IN_2_68_FOR'
+  752 | #define GLIB_DEPRECATED_IN_2_68_FOR(f) GLIB_DEPRECATED_FOR (f)
+      |                                        ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/glib-visibility.h:31:32: note: expanded from macro 'GLIB_DEPRECATED_FOR'
+   31 | #define GLIB_DEPRECATED_FOR(f) G_DEPRECATED_FOR(f) _GLIB_EXTERN
+      |                                ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/gmacros.h:1313:44: note: expanded from macro 'G_DEPRECATED_FOR'
+ 1313 | #define G_DEPRECATED_FOR(f) __attribute__((__deprecated__("Use '" #f "' instead")))
+      |                                            ^
+2 warnings generated.
+  CC      qom/cpu.o
+  CC      replay/replay.o
+  CC      replay/replay-internal.o
+  CC      replay/replay-events.o
+  CC      replay/replay-time.o
+  CC      replay/replay-input.o
+  CC      replay/replay-char.o
+  CC      replay/replay-snapshot.o
+  CC      replay/replay-net.o
+  CC      replay/replay-audio.o
+  CC      slirp/cksum.o
+  CC      slirp/if.o
+  CC      slirp/ip_icmp.o
+  CC      slirp/ip6_icmp.o
+  CC      slirp/ip6_input.o
+  CC      slirp/ip6_output.o
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:80:38: warning: taking address of packed member 'ip_src' of class or structure 'ip6' may result in an unaligned pointer value [-Waddress-of-packed-member]
+   80 |             IN6_IS_ADDR_UNSPECIFIED(&ip->ip_src)) {
+      |                                      ^~~~~~~~~~
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/netinet/in6.h:37:7: note: expanded from macro 'IN6_IS_ADDR_UNSPECIFIED'
+   37 |   ((((a)->s6_addr32[0]) == 0) && \
+      |       ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:80:38: warning: taking address of packed member 'ip_src' of class or structure 'ip6' may result in an unaligned pointer value [-Waddress-of-packed-member]
+   80 |             IN6_IS_ADDR_UNSPECIFIED(&ip->ip_src)) {
+      |                                      ^~~~~~~~~~
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/netinet/in6.h:38:7: note: expanded from macro 'IN6_IS_ADDR_UNSPECIFIED'
+   38 |    (((a)->s6_addr32[1]) == 0) && \
+      |       ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:80:38: warning: taking address of packed member 'ip_src' of class or structure 'ip6' may result in an unaligned pointer value [-Waddress-of-packed-member]
+   80 |             IN6_IS_ADDR_UNSPECIFIED(&ip->ip_src)) {
+      |                                      ^~~~~~~~~~
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/netinet/in6.h:39:7: note: expanded from macro 'IN6_IS_ADDR_UNSPECIFIED'
+   39 |    (((a)->s6_addr32[2]) == 0) && \
+      |       ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:80:38: warning: taking address of packed member 'ip_src' of class or structure 'ip6' may result in an unaligned pointer value [-Waddress-of-packed-member]
+   80 |             IN6_IS_ADDR_UNSPECIFIED(&ip->ip_src)) {
+      |                                      ^~~~~~~~~~
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/netinet/in6.h:40:7: note: expanded from macro 'IN6_IS_ADDR_UNSPECIFIED'
+   40 |    (((a)->s6_addr32[3]) == 0))
+      |       ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:275:34: warning: taking address of packed member 'ip_src' of class or structure 'ip6' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  275 |     if (IN6_IS_ADDR_UNSPECIFIED(&ip->ip_src)) {
+      |                                  ^~~~~~~~~~
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/netinet/in6.h:37:7: note: expanded from macro 'IN6_IS_ADDR_UNSPECIFIED'
+   37 |   ((((a)->s6_addr32[0]) == 0) && \
+      |       ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:275:34: warning: taking address of packed member 'ip_src' of class or structure 'ip6' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  275 |     if (IN6_IS_ADDR_UNSPECIFIED(&ip->ip_src)) {
+      |                                  ^~~~~~~~~~
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/netinet/in6.h:38:7: note: expanded from macro 'IN6_IS_ADDR_UNSPECIFIED'
+   38 |    (((a)->s6_addr32[1]) == 0) && \
+      |       ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:275:34: warning: taking address of packed member 'ip_src' of class or structure 'ip6' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  275 |     if (IN6_IS_ADDR_UNSPECIFIED(&ip->ip_src)) {
+      |                                  ^~~~~~~~~~
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/netinet/in6.h:39:7: note: expanded from macro 'IN6_IS_ADDR_UNSPECIFIED'
+   39 |    (((a)->s6_addr32[2]) == 0) && \
+      |       ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:275:34: warning: taking address of packed member 'ip_src' of class or structure 'ip6' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  275 |     if (IN6_IS_ADDR_UNSPECIFIED(&ip->ip_src)) {
+      |                                  ^~~~~~~~~~
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/netinet/in6.h:40:7: note: expanded from macro 'IN6_IS_ADDR_UNSPECIFIED'
+   40 |    (((a)->s6_addr32[3]) == 0))
+      |       ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:353:47: warning: taking address of packed member 'ip_src' of class or structure 'ip6' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  353 |                 && (!IN6_IS_ADDR_UNSPECIFIED(&ip->ip_src)
+      |                                               ^~~~~~~~~~
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/netinet/in6.h:37:7: note: expanded from macro 'IN6_IS_ADDR_UNSPECIFIED'
+   37 |   ((((a)->s6_addr32[0]) == 0) && \
+      |       ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:353:47: warning: taking address of packed member 'ip_src' of class or structure 'ip6' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  353 |                 && (!IN6_IS_ADDR_UNSPECIFIED(&ip->ip_src)
+      |                                               ^~~~~~~~~~
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/netinet/in6.h:38:7: note: expanded from macro 'IN6_IS_ADDR_UNSPECIFIED'
+   38 |    (((a)->s6_addr32[1]) == 0) && \
+      |       ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:353:47: warning: taking address of packed member 'ip_src' of class or structure 'ip6' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  353 |                 && (!IN6_IS_ADDR_UNSPECIFIED(&ip->ip_src)
+      |                                               ^~~~~~~~~~
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/netinet/in6.h:39:7: note: expanded from macro 'IN6_IS_ADDR_UNSPECIFIED'
+   39 |    (((a)->s6_addr32[2]) == 0) && \
+      |       ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:353:47: warning: taking address of packed member 'ip_src' of class or structure 'ip6' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  353 |                 && (!IN6_IS_ADDR_UNSPECIFIED(&ip->ip_src)
+      |                                               ^~~~~~~~~~
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/../sysroot/usr/include/netinet/in6.h:40:7: note: expanded from macro 'IN6_IS_ADDR_UNSPECIFIED'
+   40 |    (((a)->s6_addr32[3]) == 0))
+      |       ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:354:53: warning: taking address of packed member 'ip_dst' of class or structure 'ip6' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  354 |                     || in6_solicitednode_multicast(&ip->ip_dst))) {
+      |                                                     ^~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:91:20: note: expanded from macro 'in6_solicitednode_multicast'
+   91 |     (in6_equal_net(a, &(struct in6_addr)SOLICITED_NODE_PREFIX, 104))
+      |                    ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:355:33: warning: taking address of packed member 'target' of class or structure 'ndp_ns' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  355 |             if (in6_equal_host(&icmp->icmp6_nns.target)) {
+      |                 ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:88:23: note: expanded from macro 'in6_equal_host'
+   88 |     (in6_equal_router(a) || in6_equal_dns(a))
+      |      ~~~~~~~~~~~~~~~~~^~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:76:21: note: expanded from macro 'in6_equal_router'
+   76 |     ((in6_equal_net(a, &slirp->vprefix_addr6, slirp->vprefix_len)\
+      |                     ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:355:33: warning: taking address of packed member 'target' of class or structure 'ndp_ns' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  355 |             if (in6_equal_host(&icmp->icmp6_nns.target)) {
+      |                 ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:88:23: note: expanded from macro 'in6_equal_host'
+   88 |     (in6_equal_router(a) || in6_equal_dns(a))
+      |      ~~~~~~~~~~~~~~~~~^~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:77:25: note: expanded from macro 'in6_equal_router'
+   77 |       && in6_equal_mach(a, &slirp->vhost_addr6, slirp->vprefix_len))\
+      |                         ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:355:33: warning: taking address of packed member 'target' of class or structure 'ndp_ns' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  355 |             if (in6_equal_host(&icmp->icmp6_nns.target)) {
+      |                 ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:88:23: note: expanded from macro 'in6_equal_host'
+   88 |     (in6_equal_router(a) || in6_equal_dns(a))
+      |      ~~~~~~~~~~~~~~~~~^~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:78:21: note: expanded from macro 'in6_equal_router'
+   78 |   || (in6_equal_net(a, &(struct in6_addr)LINKLOCAL_ADDR, 64)\
+      |                     ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:355:33: warning: taking address of packed member 'target' of class or structure 'ndp_ns' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  355 |             if (in6_equal_host(&icmp->icmp6_nns.target)) {
+      |                 ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:88:23: note: expanded from macro 'in6_equal_host'
+   88 |     (in6_equal_router(a) || in6_equal_dns(a))
+      |      ~~~~~~~~~~~~~~~~~^~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:79:25: note: expanded from macro 'in6_equal_router'
+   79 |       && in6_equal_mach(a, &slirp->vhost_addr6, 64)))
+      |                         ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:355:33: warning: taking address of packed member 'target' of class or structure 'ndp_ns' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  355 |             if (in6_equal_host(&icmp->icmp6_nns.target)) {
+      |                 ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:88:43: note: expanded from macro 'in6_equal_host'
+   88 |     (in6_equal_router(a) || in6_equal_dns(a))
+      |                             ~~~~~~~~~~~~~~^~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:82:21: note: expanded from macro 'in6_equal_dns'
+   82 |     ((in6_equal_net(a, &slirp->vprefix_addr6, slirp->vprefix_len)\
+      |                     ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:355:33: warning: taking address of packed member 'target' of class or structure 'ndp_ns' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  355 |             if (in6_equal_host(&icmp->icmp6_nns.target)) {
+      |                 ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:88:43: note: expanded from macro 'in6_equal_host'
+   88 |     (in6_equal_router(a) || in6_equal_dns(a))
+      |                             ~~~~~~~~~~~~~~^~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:83:25: note: expanded from macro 'in6_equal_dns'
+   83 |       && in6_equal_mach(a, &slirp->vnameserver_addr6, slirp->vprefix_len))\
+      |                         ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:355:33: warning: taking address of packed member 'target' of class or structure 'ndp_ns' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  355 |             if (in6_equal_host(&icmp->icmp6_nns.target)) {
+      |                 ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:88:43: note: expanded from macro 'in6_equal_host'
+   88 |     (in6_equal_router(a) || in6_equal_dns(a))
+      |                             ~~~~~~~~~~~~~~^~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:84:21: note: expanded from macro 'in6_equal_dns'
+   84 |   || (in6_equal_net(a, &(struct in6_addr)LINKLOCAL_ADDR, 64)\
+      |                     ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:355:33: warning: taking address of packed member 'target' of class or structure 'ndp_ns' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  355 |             if (in6_equal_host(&icmp->icmp6_nns.target)) {
+      |                 ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:88:43: note: expanded from macro 'in6_equal_host'
+   88 |     (in6_equal_router(a) || in6_equal_dns(a))
+      |                             ~~~~~~~~~~~~~~^~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:85:25: note: expanded from macro 'in6_equal_dns'
+   85 |       && in6_equal_mach(a, &slirp->vnameserver_addr6, 64)))
+      |                         ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:414:29: warning: taking address of packed member 'ip_dst' of class or structure 'ip6' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  414 |         if (in6_equal_host(&ip->ip_dst)) {
+      |                             ^~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:88:23: note: expanded from macro 'in6_equal_host'
+   88 |     (in6_equal_router(a) || in6_equal_dns(a))
+      |                       ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:76:21: note: expanded from macro 'in6_equal_router'
+   76 |     ((in6_equal_net(a, &slirp->vprefix_addr6, slirp->vprefix_len)\
+      |                     ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:414:29: warning: taking address of packed member 'ip_dst' of class or structure 'ip6' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  414 |         if (in6_equal_host(&ip->ip_dst)) {
+      |                             ^~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:88:23: note: expanded from macro 'in6_equal_host'
+   88 |     (in6_equal_router(a) || in6_equal_dns(a))
+      |                       ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:77:25: note: expanded from macro 'in6_equal_router'
+   77 |       && in6_equal_mach(a, &slirp->vhost_addr6, slirp->vprefix_len))\
+      |                         ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:414:29: warning: taking address of packed member 'ip_dst' of class or structure 'ip6' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  414 |         if (in6_equal_host(&ip->ip_dst)) {
+      |                             ^~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:88:23: note: expanded from macro 'in6_equal_host'
+   88 |     (in6_equal_router(a) || in6_equal_dns(a))
+      |                       ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:78:21: note: expanded from macro 'in6_equal_router'
+   78 |   || (in6_equal_net(a, &(struct in6_addr)LINKLOCAL_ADDR, 64)\
+      |                     ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:414:29: warning: taking address of packed member 'ip_dst' of class or structure 'ip6' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  414 |         if (in6_equal_host(&ip->ip_dst)) {
+      |                             ^~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:88:23: note: expanded from macro 'in6_equal_host'
+   88 |     (in6_equal_router(a) || in6_equal_dns(a))
+      |                       ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:79:25: note: expanded from macro 'in6_equal_router'
+   79 |       && in6_equal_mach(a, &slirp->vhost_addr6, 64)))
+      |                         ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:414:29: warning: taking address of packed member 'ip_dst' of class or structure 'ip6' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  414 |         if (in6_equal_host(&ip->ip_dst)) {
+      |                             ^~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:88:43: note: expanded from macro 'in6_equal_host'
+   88 |     (in6_equal_router(a) || in6_equal_dns(a))
+      |                                           ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:82:21: note: expanded from macro 'in6_equal_dns'
+   82 |     ((in6_equal_net(a, &slirp->vprefix_addr6, slirp->vprefix_len)\
+      |                     ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:414:29: warning: taking address of packed member 'ip_dst' of class or structure 'ip6' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  414 |         if (in6_equal_host(&ip->ip_dst)) {
+      |                             ^~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:88:43: note: expanded from macro 'in6_equal_host'
+   88 |     (in6_equal_router(a) || in6_equal_dns(a))
+      |                                           ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:83:25: note: expanded from macro 'in6_equal_dns'
+   83 |       && in6_equal_mach(a, &slirp->vnameserver_addr6, slirp->vprefix_len))\
+      |                         ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:414:29: warning: taking address of packed member 'ip_dst' of class or structure 'ip6' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  414 |         if (in6_equal_host(&ip->ip_dst)) {
+      |                             ^~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:88:43: note: expanded from macro 'in6_equal_host'
+   88 |     (in6_equal_router(a) || in6_equal_dns(a))
+      |                                           ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:84:21: note: expanded from macro 'in6_equal_dns'
+   84 |   || (in6_equal_net(a, &(struct in6_addr)LINKLOCAL_ADDR, 64)\
+      |                     ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6_icmp.c:414:29: warning: taking address of packed member 'ip_dst' of class or structure 'ip6' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  414 |         if (in6_equal_host(&ip->ip_dst)) {
+      |                             ^~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:88:43: note: expanded from macro 'in6_equal_host'
+   88 |     (in6_equal_router(a) || in6_equal_dns(a))
+      |                                           ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip6.h:85:25: note: expanded from macro 'in6_equal_dns'
+   85 |       && in6_equal_mach(a, &slirp->vnameserver_addr6, 64)))
+      |                         ^
+  CC      slirp/ip_input.o
+  CC      slirp/ip_output.o
+  CC      slirp/dnssearch.o
+29 warnings generated.
+  CC      slirp/dhcpv6.o
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip_input.c:159:43: warning: taking address of packed member 'ip_link' of class or structure 'ipq' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  159 |                 for (l = slirp->ipq.ip_link.next; l != &slirp->ipq.ip_link;
+      |                                                         ^~~~~~~~~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/ip_input.c:441:18: warning: taking address of packed member 'ip_link' of class or structure 'ipq' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  441 |     while (l != &slirp->ipq.ip_link) {
+      |                  ^~~~~~~~~~~~~~~~~~
+  CC      slirp/slirp.o
+2 warnings generated.
+  CC      slirp/mbuf.o
+  CC      slirp/misc.o
+  CC      slirp/sbuf.o
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/slirp.c:398:19: warning: taking address of packed member 'ip_link' of class or structure 'ipq' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  398 |                 (&slirp->ipq.ip_link != slirp->ipq.ip_link.next));
+      |                   ^~~~~~~~~~~~~~~~~~
+  CC      slirp/socket.o
+  CC      slirp/tcp_input.o
+  CC      slirp/tcp_output.o
+1 warning generated.
+  CC      slirp/tcp_subr.o
+  CC      slirp/tcp_timer.o
+  CC      slirp/udp.o
+  CC      slirp/udp6.o
+  CC      slirp/bootp.o
+  CC      slirp/tftp.o
+  CC      slirp/arp_table.o
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/udp6.c:67:21: warning: taking address of packed member 'ip_dst' of class or structure 'ip6' may result in an unaligned pointer value [-Waddress-of-packed-member]
+   67 |         (in6_equal(&ip->ip_dst, &slirp->vhost_addr6) ||
+      |                     ^~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/slirp/udp6.c:68:21: warning: taking address of packed member 'ip_dst' of class or structure 'ip6' may result in an unaligned pointer value [-Waddress-of-packed-member]
+   68 |          in6_equal(&ip->ip_dst, &(struct in6_addr)ALLDHCP_MULTICAST))) {
+      |                     ^~~~~~~~~~
+2 warnings generated.
+  CC      slirp/ndp_table.o
+  CC      ui/keymaps.o
+  CC      ui/console.o
+  CC      ui/cursor.o
+  CC      ui/qemu-pixman.o
+  CC      ui/input.o
+  CC      ui/input-keymap.o
+  CC      ui/input-legacy.o
+  CC      ui/input-linux.o
+  CC      ui/sdl2.o
+  CC      ui/sdl2-input.o
+  CC      ui/sdl2-2d.o
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/ui/sdl2.c:815:8: error: use of undeclared identifier 'limbo_sdl_scale_hint'
+  815 |     if(limbo_sdl_scale_hint == 1) {
+      |        ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/ui/sdl2.c:817:9: error: call to undeclared function 'LOGI'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]
+  817 |         LOGI("Setting SDL_HINT_RENDER_SCALE_QUALITY to %d, code = %d", limbo_sdl_scale_hint, res);
+      |         ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/ui/sdl2.c:817:72: error: use of undeclared identifier 'limbo_sdl_scale_hint'
+  817 |         LOGI("Setting SDL_HINT_RENDER_SCALE_QUALITY to %d, code = %d", limbo_sdl_scale_hint, res);
+      |                                                                        ^
+3 errors generated.
+make: *** [/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/rules.mak:69: ui/sdl2.o] Error 1
+make: *** Waiting for unfinished jobs....
+make: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/build291'
