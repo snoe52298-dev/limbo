@@ -1,0 +1,12 @@
+downloading glib-2.90.1.tar.xz
+extracting glib-2.90.1.tar.xz -> glib
+downloading pixman-0.46.4.tar.gz
+curl: (28) Connection timeout after 20000 ms
+curl: (28) Connection timeout after 20000 ms
+curl: (28) Connection timeout after 20000 ms
+curl: (28) Connection timeout after 20000 ms
+error: could not download pixman-0.46.4.tar.gz
+  Get it by hand and put it at:
+    /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/pixman-0.46.4.tar.gz
+  Upstream location:
+    https://www.cairographics.org/releases/pixman-0.46.4.tar.gz
