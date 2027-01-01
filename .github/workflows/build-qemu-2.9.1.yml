@@ -48,7 +48,22 @@ jobs:
           echo "NDK_ROOT=${{ steps.ndk.outputs.ndk-path }}" >> "$GITHUB_ENV"
           echo "PYTHON2=/usr/bin/python2.7" >> "$GITHUB_ENV"
           # the meson/ninja dependency builds call <triple>29-clang by bare name
-          echo "${{ steps.ndk.outputs.ndk-path }}/toolchains/llvm/prebuilt/linux-x86_64/bin" >> "$GITHUB_PATH"
+          NDK_BIN="${{ steps.ndk.outputs.ndk-path }}/toolchains/llvm/prebuilt/linux-x86_64/bin"
+          echo "$NDK_BIN" >> "$GITHUB_PATH"
+          # Recent meson emits an empty "-Wl,-rpath," which makes lld swallow the
+          # next linker flag (stray --end-group, version script read as input...).
+          # Wrap the NDK compilers and drop that one argument.
+          mkdir -p "$HOME/cc-shim"
+          for n in clang clang++; do
+            cat > "$HOME/cc-shim/aarch64-linux-android29-$n" <<SHIM
+          #!/bin/bash
+          args=()
+          for a in "\$@"; do [ "\$a" = "-Wl,-rpath," ] || args+=("\$a"); done
+          exec $NDK_BIN/aarch64-linux-android29-$n "\${args[@]}"
+          SHIM
+            chmod +x "$HOME/cc-shim/aarch64-linux-android29-$n"
+          done
+          echo "$HOME/cc-shim" >> "$GITHUB_PATH"
 
       - name: Fetch dependency sources (glib, pixman, libffi, SDL2)
         working-directory: ${{ env.JNI }}
@@ -57,12 +72,6 @@ jobs:
       - name: Pre-download glib meson subprojects (proxy-libintl, gvdb, ...)
         working-directory: ${{ env.JNI }}/glib
         run: meson subprojects download 2>&1 | tee -a /tmp/build.log
-
-      - name: Work around meson/lld empty-rpath bug in libslirp (skip version script)
-        working-directory: ${{ env.JNI }}
-        run: |
-          sed -i "s/^if cc.has_link_argument(/if false and cc.has_link_argument(/" slirp/meson.build
-          grep -n "if false and cc.has_link_argument" slirp/meson.build
 
       - name: Build dependencies (make deps)
         working-directory: ${{ env.JNI }}
