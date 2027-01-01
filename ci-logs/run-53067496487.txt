@@ -1,0 +1,400 @@
+  372 |                                 map[c*5/4+1]<<8-2*c%8 & 1023 ];
+      |                                                ^
+      |                                               (      )
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/..//jni/compat/musl/../musl/musl-locale/iconv.c:407:23: warning: operator '<<' has lower precedence than '-'; '-' will be evaluated first [-Wshift-op-parentheses]
+  407 |                                         tomap[c*5/4+1]<<8-2*c%8 & 1023 ]) {
+      |                                                       ~~~^~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/..//jni/compat/musl/../musl/musl-locale/iconv.c:407:23: note: place parentheses around the '-' expression to silence this warning
+  407 |                                         tomap[c*5/4+1]<<8-2*c%8 & 1023 ]) {
+      |                                                          ^
+      |                                                         (      )
+4 warnings generated.
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] SharedLibrary  : libcompat-musl.so
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Install        : libcompat-musl.so => libs/arm64-v8a/libcompat-musl.so
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] SharedLibrary  : liblimbo.so
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+make[1]: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+[arm64-v8a] Install        : liblimbo.so => libs/arm64-v8a/liblimbo.so
+make[1]: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main'
+mkdir -p ../libs/arm64-v8a && cp -f /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libglib-2.0.so /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libgobject-2.0.so /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libgio-2.0.so /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libgmodule-2.0.so /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libintl.so /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libpixman-1.so /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libslirp.so /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libepoxy.so ../libs/arm64-v8a/
+if [ -f /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/qemu/build/qemu-system-x86_64 ]; then cp -f /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/qemu/build/qemu-system-x86_64 ../libs/arm64-v8a/libqemu-system-x86_64.so && /opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-strip --strip-unneeded ../libs/arm64-v8a/libqemu-system-x86_64.so; else echo "qemu not built yet, skipping"; fi; if [ -f /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/qemu/build/qemu-system-aarch64 ]; then cp -f /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/qemu/build/qemu-system-aarch64 ../libs/arm64-v8a/libqemu-system-aarch64.so && /opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-strip --strip-unneeded ../libs/arm64-v8a/libqemu-system-aarch64.so; else echo "qemu aarch64 not built yet, skipping"; fi; if [ -f /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/qemu/build/accel/henge/libqemu-henge.so ]; then cp -f /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/qemu/build/accel/henge/libqemu-henge.so ../libs/arm64-v8a/libqemu-henge.so && /opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-strip --strip-unneeded ../libs/arm64-v8a/libqemu-henge.so; fi
+qemu not built yet, skipping
+qemu aarch64 not built yet, skipping
+downloading https://download.qemu.org/qemu-2.9.1.tar.xz
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 22.5M  100 22.5M    0     0  32.6M      0 --:--:-- --:--:-- --:--:-- 32.5M
+extracting qemu-2.9.1
+applying patches/qemu-2.9.1.patch (upstream Limbo port)
+patching file audio/audio.c
+patching file configure
+patching file exec.c
+patching file hw/display/vga.c
+patching file include/ui/console.h
+patching file kvm-all.c
+patching file Makefile
+patching file Makefile.target
+patching file monitor.c
+patching file slirp/misc.c
+patching file ui/console.c
+patching file ui/sdl2-2d.c
+patching file ui/sdl2.c
+patching file ui/vnc.c
+patching file util/qemu-openpty.c
+applying patches/qemu-2.9.1-limbo-arc.patch
+patching file Makefile.target
+patching file configure
+patching file disas/arm-a64.cc
+patching file ui/sdl2-2d.c
+configuring qemu-2.9.1 (out-of-tree objdir: build291)
+Ignoring SDL probe
+Ignoring: libs_softmmu=-lutil -L/root/limbo/limbo-android-lib/src/main/libs/arm64-v8a -lSDL2  -L$(BUILD_DIR)/dtc/libfdt -lfdt
+Install prefix    /usr/local
+BIOS directory    /usr/local/share/qemu
+binary directory  /usr/local/bin
+library directory /usr/local/lib
+module directory  /usr/local/lib/qemu
+libexec directory /usr/local/libexec
+include directory /usr/local/include
+config directory  /usr/local/etc
+local state directory   /usr/local/var
+Manual directory  /usr/local/share/man
+ELF interp prefix /usr/gnemul/qemu-%M
+Source path       /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1
+C compiler        /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/.toolchain/bin/aarch64-linux-android-gcc
+Host C compiler   cc
+C++ compiler      /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/.toolchain/bin/aarch64-linux-android-g++
+Objective-C compiler clang
+ARFLAGS           rv
+CFLAGS            -O2 -g 
+QEMU_CFLAGS       -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/pixman-1 -I$(SRC_PATH)/dtc/libfdt -pthread -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include -DPCRE2_STATIC -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0 -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include -I/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include  -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -Wstrict-prototypes -Wredundant-decls -Wall -Wundef -Wwrite-strings -Wmissing-prototypes -fno-strict-aliasing -fno-common -fwrapv  -fPIC -DSDL_MAIN_HANDLED -O3 -Wno-string-plus-int -Wno-initializer-overrides -Wendif-labels -Wno-shift-negative-value -Wno-missing-include-dirs -Wempty-body -Wnested-externs -Wformat-security -Wformat-y2k -Winit-self -Wignored-qualifiers -Wold-style-definition -Wtype-limits -fstack-protector-strong
+LDFLAGS           -g  -shared -L/home/runner/work/limbo/limbo/limbo-android-lib/src/main/libs/arm64-v8a -lcompat-limbo
+make              make
+install           install
+python            /usr/bin/python2.7 -B
+smbd              /usr/sbin/smbd
+module support    no
+host CPU          aarch64
+host big endian   no
+target list       x86_64-softmmu
+tcg debug enabled no
+gprof enabled     no
+sparse enabled    no
+strip binaries    yes
+profiler          no
+static build      no
+pixman            system
+SDL support       yes (2.32.10)
+GTK support       no 
+GTK GL support    no
+VTE support       no 
+TLS priority      NORMAL
+GNUTLS support    no
+GNUTLS rnd        no
+libgcrypt         no
+libgcrypt kdf     no
+nettle            no 
+nettle kdf        no
+libtasn1          no
+curses support    no
+virgl support     no
+curl support      no
+mingw32 support   no
+Audio drivers     sdl
+Block whitelist (rw) 
+Block whitelist (ro) 
+VirtFS support    no
+VNC support       yes
+VNC SASL support  no
+VNC JPEG support  no
+VNC PNG support   no
+xen support       no
+brlapi support    no
+bluez  support    no
+Documentation     no
+PIE               no
+vde support       no
+netmap support    no
+Linux AIO support no
+ATTR/XATTR support yes
+Install blobs     yes
+KVM support       yes
+HAX support       no
+RDMA support      no
+TCG interpreter   no
+fdt support       yes
+preadv support    no
+fdatasync         yes
+madvise           yes
+posix_madvise     yes
+libcap-ng support no
+vhost-net support yes
+vhost-scsi support yes
+vhost-vsock support yes
+Trace backends    log
+spice support     no 
+rbd support       no
+xfsctl support    no
+smartcard support no
+libusb            no
+usb net redir     no
+OpenGL support    no
+OpenGL dmabufs    no
+libiscsi support  no
+libnfs support    no
+build guest agent yes
+QGA VSS support   no
+QGA w32 disk info no
+QGA MSI support   no
+seccomp support   no
+coroutine backend sigaltstack
+coroutine pool    yes
+debug stack usage no
+GlusterFS support no
+gcov              gcov
+gcov enabled      no
+TPM support       yes
+libssh2 support   no
+TPM passthrough   no
+QOM debugging     yes
+lzo support       no
+snappy support    no
+bzip2 support     no
+NUMA host support no
+tcmalloc support  no
+jemalloc support  no
+avx2 optimization no
+replication support yes
+building qemu-system-x86_64 (2.9.1)
+make: Entering directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/build291'
+  GEN     x86_64-softmmu/config-devices.mak.tmp
+mkdir -p dtc/libfdt
+  GEN     config-host.h
+mkdir -p dtc/tests
+  GEN     qemu-options.def
+  GEN     qmp-commands.h
+  GEN     x86_64-softmmu/config-devices.mak
+  GEN     qapi-types.h
+  GEN     qapi-visit.h
+  GEN     qapi-event.h
+  GEN     qmp-marshal.c
+  GEN     qapi-types.c
+  GEN     qapi-visit.c
+  GEN     qapi-event.c
+  GEN     qmp-introspect.h
+  GEN     qmp-introspect.c
+  GEN     trace/generated-tcg-tracers.h
+  GEN     trace/generated-helpers-wrappers.h
+  GEN     trace/generated-helpers.h
+  GEN     trace/generated-helpers.c
+  GEN     module_block.h
+  GEN     trace-root.h
+  GEN     util/trace.h
+  GEN     crypto/trace.h
+  GEN     io/trace.h
+  GEN     migration/trace.h
+  GEN     block/trace.h
+  GEN     backends/trace.h
+  GEN     hw/block/trace.h
+  GEN     hw/block/dataplane/trace.h
+  GEN     hw/char/trace.h
+  GEN     hw/intc/trace.h
+  GEN     hw/net/trace.h
+  GEN     hw/virtio/trace.h
+  GEN     hw/audio/trace.h
+  GEN     hw/misc/trace.h
+  GEN     hw/usb/trace.h
+  GEN     hw/scsi/trace.h
+  GEN     hw/nvram/trace.h
+  GEN     hw/display/trace.h
+  GEN     hw/input/trace.h
+  GEN     hw/timer/trace.h
+  GEN     hw/dma/trace.h
+  GEN     hw/sparc/trace.h
+  GEN     hw/sd/trace.h
+  GEN     hw/isa/trace.h
+  GEN     hw/mem/trace.h
+  GEN     hw/i386/trace.h
+  GEN     hw/i386/xen/trace.h
+  GEN     hw/9pfs/trace.h
+  GEN     hw/ppc/trace.h
+  GEN     hw/pci/trace.h
+  GEN     hw/s390x/trace.h
+  GEN     hw/vfio/trace.h
+  GEN     hw/acpi/trace.h
+  GEN     hw/arm/trace.h
+  GEN     hw/alpha/trace.h
+  GEN     hw/xen/trace.h
+  GEN     ui/trace.h
+  GEN     audio/trace.h
+  GEN     net/trace.h
+  GEN     target/arm/trace.h
+  GEN     target/i386/trace.h
+  GEN     target/mips/trace.h
+  GEN     target/sparc/trace.h
+  GEN     target/s390x/trace.h
+  GEN     target/ppc/trace.h
+  GEN     qom/trace.h
+  GEN     linux-user/trace.h
+  GEN     qapi/trace.h
+  GEN     trace-root.c
+  GEN     util/trace.c
+  GEN     crypto/trace.c
+  GEN     io/trace.c
+  GEN     migration/trace.c
+  GEN     block/trace.c
+  GEN     backends/trace.c
+  GEN     hw/block/trace.c
+  GEN     hw/block/dataplane/trace.c
+  GEN     hw/char/trace.c
+  GEN     hw/intc/trace.c
+  GEN     hw/net/trace.c
+  GEN     hw/virtio/trace.c
+  GEN     hw/audio/trace.c
+  GEN     hw/misc/trace.c
+  GEN     hw/usb/trace.c
+  GEN     hw/scsi/trace.c
+  GEN     hw/nvram/trace.c
+  GEN     hw/display/trace.c
+  GEN     hw/input/trace.c
+  GEN     hw/timer/trace.c
+  GEN     hw/dma/trace.c
+  GEN     hw/sparc/trace.c
+  GEN     hw/sd/trace.c
+  GEN     hw/isa/trace.c
+  GEN     hw/mem/trace.c
+  GEN     hw/i386/trace.c
+  GEN     hw/i386/xen/trace.c
+  GEN     hw/9pfs/trace.c
+  GEN     hw/ppc/trace.c
+  GEN     hw/pci/trace.c
+  GEN     hw/s390x/trace.c
+  GEN     hw/vfio/trace.c
+  GEN     hw/acpi/trace.c
+  GEN     hw/arm/trace.c
+  GEN     hw/alpha/trace.c
+  GEN     hw/xen/trace.c
+  GEN     ui/trace.c
+  GEN     audio/trace.c
+  GEN     net/trace.c
+  GEN     target/arm/trace.c
+  GEN     target/i386/trace.c
+  GEN     target/mips/trace.c
+  GEN     target/sparc/trace.c
+  GEN     target/s390x/trace.c
+  GEN     target/ppc/trace.c
+  GEN     qom/trace.c
+  GEN     linux-user/trace.c
+  GEN     qapi/trace.c
+  GEN     config-all-devices.mak
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/dumptrees.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/trees.S
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/testutils.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/value-labels.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/asm_tree_dump.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/truncated_property.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/check_path.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/overlay_bad_fixup.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/overlay.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/subnode_iterate.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/property_iterate.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/integer-expressions.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/utilfdt_test.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/path_offset_aliases.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/add_subnode_with_nops.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/dtbs_equal_unordered.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/dtb_reverse.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/dtbs_equal_ordered.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/extra-terminating-null.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/incbin.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/boot-cpuid.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/phandle_format.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/path-references.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/references.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/string_escapes.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/propname_escapes.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/appendprop2.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/appendprop1.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/del_node.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/del_property.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/setprop.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/set_name.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/rw_tree1.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/open_pack.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/nopulate.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/mangle-layout.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/move_and_save.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/sw_tree1.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/nop_node.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/nop_property.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/setprop_inplace.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/stringlist.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/addr_size_cells.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/notfound.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/sized_cells.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/char_literal.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/get_alias.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/node_offset_by_compatible.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/node_check_compatible.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/node_offset_by_phandle.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/node_offset_by_prop_value.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/parent_offset.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/supernode_atdepth_offset.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/get_path.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/get_phandle.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/getprop.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/get_name.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/path_offset.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/subnode_offset.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/find_property.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/root_node.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/tests/get_mem_rsv.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/libfdt/fdt_overlay.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/libfdt/fdt_addresses.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/libfdt/fdt_empty_tree.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/libfdt/fdt_strerror.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/libfdt/fdt_rw.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/libfdt/fdt_sw.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/libfdt/fdt_wip.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/libfdt/fdt_ro.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/libfdt/fdt.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/util.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/fdtput.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/fdtget.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/fdtdump.c
+	 LEX convert-dtsv0-lexer.lex.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/srcpos.c
+	 BISON dtc-parser.tab.c
+	 LEX dtc-lexer.lex.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/treesource.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/livetree.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/fstree.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/flattree.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/dtc.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/data.c
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/checks.c
+	 DEP convert-dtsv0-lexer.lex.c
+	 DEP dtc-parser.tab.c
+	 DEP dtc-lexer.lex.c
+	CHK version_gen.h
+	UPD version_gen.h
+	 DEP /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/dtc/util.c
+	 CC libfdt/fdt.o
+	 CC libfdt/fdt_ro.o
+	 CC libfdt/fdt_wip.o
+	 CC libfdt/fdt_sw.o
+	 CC libfdt/fdt_rw.o
+	 CC libfdt/fdt_strerror.o
+	 CC libfdt/fdt_empty_tree.o
+	 CC libfdt/fdt_addresses.o
+	 CC libfdt/fdt_overlay.o
+	 AR libfdt/libfdt.a
+/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ar: warning: creating libfdt/libfdt.a
+make: *** No rule to make target 'qemu-system-x86_64'.  Stop.
+make: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/build291'
