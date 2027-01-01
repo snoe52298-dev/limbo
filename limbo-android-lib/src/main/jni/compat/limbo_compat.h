@@ -7,6 +7,10 @@
 extern JavaVM *jvm;
 extern jobject jobj;
 extern jclass jcls;
+#ifdef __cplusplus
+extern "C" {
+#endif
+
 extern pthread_mutex_t fd_lock;
 extern const char * storage_base_dir;
 extern const char * limbo_base_dir;
@@ -18,5 +22,9 @@ void * valloc (size_t size);
 const char* strchrnul(const char* s, int c);
 #endif
 
+
+#ifdef __cplusplus
+}
+#endif
 
 #endif
