@@ -98,7 +98,9 @@ jobs:
       - name: Save log tail to repo on failure
         if: failure()
         run: |
-          tail -n 400 /tmp/build.log > /tmp/tail.txt || echo "no log" > /tmp/tail.txt
+          tail -n 150 /tmp/build.log > /tmp/tail.txt || echo "no log" > /tmp/tail.txt
+          CL="$JNI/downloads/qemu-2.9.1/build291/config.log"
+          if [ -f "$CL" ]; then echo "=== config.log (tail) ===" >> /tmp/tail.txt; tail -n 80 "$CL" >> /tmp/tail.txt; fi
           B64=$(base64 -w0 /tmp/tail.txt)
           curl -s -X PUT -H "Authorization: Bearer ${{ github.token }}" \
             -H "Accept: application/vnd.github+json" \
