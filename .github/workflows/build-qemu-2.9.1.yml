@@ -1,0 +1,68 @@
+name: Build QEMU 2.9.1 (legacy backend)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/build-qemu-2.9.1.yml"
+
+# ubuntu-22.04 on purpose: QEMU 2.9.1's scripts/qapi need python2.7,
+# which is still packaged there but not on 24.04.
+jobs:
+  qemu-2-9-1:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 180
+    env:
+      NDK_VERSION: r28c            # 28.2.13676358, the NDK the repo was built with
+      JNI: limbo-android-lib/src/main/jni
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install host packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            python2.7 python3-pip pkg-config ninja-build make patch xz-utils \
+            curl ca-certificates build-essential autoconf automake libtool \
+            gettext flex bison
+          sudo ln -sf /usr/bin/python2.7 /usr/local/bin/python2
+          pip3 install --user meson
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - name: Set up Android NDK
+        id: ndk
+        uses: nttld/setup-ndk@v1
+        with:
+          ndk-version: ${{ env.NDK_VERSION }}
+          add-to-path: false
+
+      - name: Export toolchain locations
+        run: |
+          echo "NDK_ROOT=${{ steps.ndk.outputs.ndk-path }}" >> "$GITHUB_ENV"
+          echo "PYTHON2=/usr/bin/python2.7" >> "$GITHUB_ENV"
+
+      - name: Fetch dependency sources (glib, pixman, libffi, SDL2)
+        working-directory: ${{ env.JNI }}
+        run: ./fetch-deps.sh
+
+      - name: Build dependencies (make deps)
+        working-directory: ${{ env.JNI }}
+        run: make deps
+
+      - name: Build libcompat-limbo.so and SDL2 (make ndk)
+        working-directory: ${{ env.JNI }}
+        run: make ndk
+
+      - name: Build QEMU 2.9.1
+        working-directory: ${{ env.JNI }}
+        run: ./build-qemu.sh 2.9.1
+
+      - name: Show result
+        run: ls -l limbo-android-lib/src/main/libs/arm64-v8a/
+
+      - name: Upload native libraries
+        uses: actions/upload-artifact@v4
+        with:
+          name: limbo-qemu-2.9.1-arm64-v8a
+          path: limbo-android-lib/src/main/libs/arm64-v8a/
+          if-no-files-found: error
