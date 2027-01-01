@@ -1,0 +1,400 @@
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gdate.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gdatetime.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gdir.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/genviron.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gerror.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gfileutils.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/ggettext.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/ghash.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/ghmac.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/ghook.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/ghostutils.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gi18n.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gi18n-lib.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/giochannel.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gkeyfile.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/glist.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gmacros.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gmain.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gmappedfile.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gmarkup.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gmem.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gmessages.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gnode.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/goption.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gpathbuf.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gpattern.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gpoll.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gprimes.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gqsort.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gquark.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gqueue.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/grand.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/grcbox.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/grefcount.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/grefstring.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gregex.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gscanner.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gsequence.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gshell.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gslice.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gslist.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gspawn.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gstdio.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gstrfuncs.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gstrvbuilder.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gtestutils.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gstring.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gstringchunk.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gthread.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gthreadpool.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gtimer.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gtimezone.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gtrashstack.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gtree.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gtypes.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/guuid.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gunicode.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/guri.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gutils.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gvarianttype.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gvariant.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gversion.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/gprintf.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gobject/gobject-autocleanups.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gobject
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gobject/glib-types.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gobject
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gobject/gbinding.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gobject
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gobject/gbindinggroup.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gobject
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gobject/gboxed.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gobject
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gobject/gclosure.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gobject
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gobject/genums.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gobject
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gobject/gmarshal.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gobject
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gobject/gobject.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gobject
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gobject/gparam.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gobject
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gobject/gparamspecs.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gobject
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gobject/gsignal.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gobject
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gobject/gsignalgroup.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gobject
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gobject/gsourceclosure.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gobject
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gobject/gtype.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gobject
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gobject/gtypemodule.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gobject
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gobject/gtypeplugin.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gobject
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gobject/gvalue.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gobject
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gobject/gvaluearray.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gobject
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gobject/gvaluecollector.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gobject
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gobject/gvaluetypes.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gobject
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gobject/gobjectnotifyqueue.c to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gobject
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gmodule/gmodule.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gfiledescriptorbased.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/gio-unix-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gunixmounts.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/gio-unix-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gunixfdmessage.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/gio-unix-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gunixinputstream.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/gio-unix-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gunixoutputstream.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/gio-unix-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdesktopappinfo.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/gio-unix-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gappinfo.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gasyncinitable.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gasyncresult.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gbufferedinputstream.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gbufferedoutputstream.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gbytesicon.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gcancellable.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gcontenttype.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gcharsetconverter.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gconverter.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gconverterinputstream.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gconverteroutputstream.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdatagrambased.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdatainputstream.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdataoutputstream.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdebugcontroller.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdebugcontrollerdbus.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdrive.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gemblem.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gemblemedicon.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gfile.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gfileattribute.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gfileenumerator.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gfileicon.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gfileinfo.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gfileinputstream.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gfilemonitor.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gfilenamecompleter.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gfileoutputstream.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gfileiostream.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gfilterinputstream.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gfilteroutputstream.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gicon.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/ginetaddress.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/ginetaddressmask.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/ginetsocketaddress.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/ginitable.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/ginputstream.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gio.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gio-autocleanups.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gioenums.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gioerror.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/giomodule.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gioscheduler.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/giostream.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/giotypes.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/giptosmessage.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gipv6tclassmessage.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gloadableicon.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gmount.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gmemoryinputstream.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gmemorymonitor.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gmemoryoutputstream.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gmountoperation.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gnativesocketaddress.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gnativevolumemonitor.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gnetworkaddress.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gnetworkmonitor.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gnetworkservice.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/goutputstream.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gpermission.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gpollableinputstream.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gpollableoutputstream.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gpollableutils.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gpowerprofilemonitor.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gproxy.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gproxyaddress.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gproxyaddressenumerator.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gproxyresolver.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gresolver.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gresource.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gseekable.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gsimpleasyncresult.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gsimpleiostream.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gsimplepermission.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gsimpleproxyresolver.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gsocket.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gsocketaddress.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gsocketaddressenumerator.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gsocketclient.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gsocketconnectable.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gsocketconnection.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gsocketcontrolmessage.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gsocketlistener.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gsocketservice.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gsrvtarget.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gsubprocess.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gsubprocesslauncher.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gtask.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gtcpconnection.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gtcpwrapperconnection.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gthemedicon.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gthreadedsocketservice.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gtlsbackend.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gtlscertificate.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gtlsclientconnection.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gtlsconnection.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gtlsdatabase.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gtlsfiledatabase.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gtlsinteraction.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gtlspassword.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gtlsserverconnection.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdtlsconnection.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdtlsclientconnection.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdtlsserverconnection.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gunixconnection.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gunixcredentialsmessage.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gunixfdlist.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gunixsocketaddress.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gvfs.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gvolume.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gvolumemonitor.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gzlibcompressor.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gzlibdecompressor.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/glistmodel.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gliststore.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gapplication.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gapplicationcommandline.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gactiongroup.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gactionmap.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gsimpleactiongroup.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gremoteactiongroup.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gactiongroupexporter.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdbusactiongroup.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gaction.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gpropertyaction.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gsimpleaction.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gmenumodel.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gmenu.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gmenuexporter.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdbusmenumodel.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gnotification.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gsettingsbackend.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gsettingsschema.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gsettings.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdbusauthobserver.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gcredentials.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdbusutils.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdbuserror.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdbusaddress.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdbusconnection.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdbusmessage.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdbusnameowning.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdbusnamewatching.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdbusproxy.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdbusintrospection.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdbusmethodinvocation.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdbusserver.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdbusinterface.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdbusinterfaceskeleton.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdbusobject.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdbusobjectskeleton.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdbusobjectproxy.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdbusobjectmanager.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdbusobjectmanagerclient.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gdbusobjectmanagerserver.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gtestdbus.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/giarginfo.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/gibaseinfo.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/gicallableinfo.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/gicallbackinfo.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/giconstantinfo.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/gienuminfo.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/gifieldinfo.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/giflagsinfo.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/gifunctioninfo.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/giinterfaceinfo.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/giobjectinfo.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/gipropertyinfo.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/giregisteredtypeinfo.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/girepository.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/girepository-autocleanups.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/gisignalinfo.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/gistructinfo.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/gitypeinfo.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/gitypelib.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/gitypes.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/giunioninfo.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/giunresolvedinfo.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/givalueinfo.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/givfuncinfo.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/girepository/girffi.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/girepository
+Installing new directory /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/gio/modules
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/tools/glib-gettextize to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/bin
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/tools/glib.supp to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/glib-2.0/valgrind
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/glib/glibconfig.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/glib-2.0/include
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/glib-2.0.pc to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/pkgconfig
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/glib/gtester-report to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/bin
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/glib/glib_gdb.py to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/glib-2.0/gdb
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/glib/libglib-2.0.so.0.9000.1-gdb.py to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/gdb/auto-load/.//home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/gobject/glib-genmarshal to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/bin
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/gobject/glib-mkenums to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/bin
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/gobject-2.0.pc to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/pkgconfig
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gobject/gobject_gdb.py to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/glib-2.0/gdb
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/gobject/libgobject-2.0.so.0.9000.1-gdb.py to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/gdb/auto-load/.//home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/gthread-2.0.pc to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/pkgconfig
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/gmodule-no-export-2.0.pc to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/pkgconfig
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/gmodule-export-2.0.pc to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/pkgconfig
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/gmodule-2.0.pc to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/pkgconfig
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/gio/gnetworking.h to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/gio
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/gio/gdbus-2.0/codegen/gdbus-codegen to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/bin
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/gio/gdbus-2.0/codegen/config.py to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/glib-2.0/codegen
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/completion/gapplication to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/bash-completion/completions
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/completion/gdbus to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/bash-completion/completions
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/completion/gio to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/bash-completion/completions
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/completion/gsettings to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/bash-completion/completions
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/completion/gresource to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/bash-completion/completions
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/gio-2.0.pc to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/pkgconfig
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/gio-unix-2.0.pc to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/pkgconfig
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gresource.dtd to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/glib-2.0/dtds
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gschema.dtd to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/glib-2.0/schemas
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gschema.loc to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/gettext/its
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/gio/gschema.its to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/gettext/its
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-glib/meson-private/girepository-2.0.pc to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/pkgconfig
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/po/Makefile.in.in to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/glib-2.0/gettext/po
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/m4macros/glib-2.0.m4 to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/aclocal
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/m4macros/glib-gettext.m4 to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/aclocal
+Installing /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/glib/m4macros/gsettings.m4 to /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/share/aclocal
+PATH=/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin:$PATH PKG_CONFIG_PATH=/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/pkgconfig PKG_CONFIG_LIBDIR=/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/pkgconfig meson setup /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-slirp /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/slirp \
+	--cross-file /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/android-config/meson-cross-android-arm64.ini --prefix=/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix --default-library=shared --buildtype=release \
+	|| PATH=/opt/hostedtoolcache/ndk/r28c/x64/toolchains/llvm/prebuilt/linux-x86_64/bin:$PATH PKG_CONFIG_PATH=/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/pkgconfig PKG_CONFIG_LIBDIR=/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/pkgconfig meson setup --reconfigure /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-slirp /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/slirp \
+	--cross-file /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/android-config/meson-cross-android-arm64.ini --prefix=/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix --default-library=shared --buildtype=release
+The Meson build system
+Version: 1.13.1
+Source dir: /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/slirp
+Build dir: /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-slirp
+Build type: cross build
+Project name: libslirp
+Project version: 4.9.1
+Cross compiler sanity tests disabled via the cross file.
+C compiler for the host machine: aarch64-linux-android29-clang (clang 19.0.1 "Android (13624864, +pgo, +bolt, +lto, +mlgo, based on r530567e) clang version 19.0.1 (https://android.googlesource.com/toolchain/llvm-project 97a699bf4812a18fb657c2779f5296a4ab2694d2)")
+C linker for the host machine: aarch64-linux-android29-clang ld.lld 19.0.1
+C compiler for the build machine: cc (gcc 11.4.0 "cc (Ubuntu 11.4.0-1ubuntu1~22.04.4) 11.4.0")
+C linker for the build machine: cc ld.lld 19.0.1
+Build machine cpu family: x86_64
+Build machine cpu: x86_64
+Host machine cpu family: aarch64
+Host machine cpu: aarch64
+Target machine cpu family: aarch64
+Target machine cpu: aarch64
+C++ compiler for the host machine: aarch64-linux-android29-clang++ (clang 19.0.1 "Android (13624864, +pgo, +bolt, +lto, +mlgo, based on r530567e) clang version 19.0.1 (https://android.googlesource.com/toolchain/llvm-project 97a699bf4812a18fb657c2779f5296a4ab2694d2)")
+C++ linker for the host machine: aarch64-linux-android29-clang++ ld.lld 19.0.1
+Found pkg-config: YES (/usr/bin/pkg-config) 0.29.2
+Run-time dependency glib-2.0 found: YES 2.90.1
+Compiler for C supports arguments -Wmissing-prototypes: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wredundant-decls: YES 
+Compiler for C supports arguments -Wundef: YES 
+Compiler for C supports arguments -Wwrite-strings: YES 
+Check usable header "valgrind/valgrind.h" : NO 
+Compiler for C supports link arguments -Wl,--version-script,/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/slirp/src/libslirp.test.map: YES 
+Configuring libslirp-version.h using configuration
+Found pkg-config: YES (/usr/bin/pkg-config) 0.29.2
+Build targets in project: 3
+
+libslirp 4.9.1
+
+  User defined options
+    Cross files    : /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/android-config/meson-cross-android-arm64.ini
+    buildtype      : release
+    default_library: shared
+    prefix         : /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix
+
+Found ninja-1.13.2 at /usr/local/bin/ninja
+ninja -C /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-slirp install
+ninja: Entering directory `/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/build-slirp'
+[1/38] Compiling C object libslirp.so.p/src_arp_table.c.o
+[2/38] Compiling C object libslirp.so.p/src_if.c.o
+[3/38] Compiling C object libslirp.so.p/src_cksum.c.o
+[4/38] Compiling C object libslirp.so.p/src_dhcpv6.c.o
+[5/38] Compiling C object libslirp.so.p/src_ip6_input.c.o
+[6/38] Compiling C object libslirp.so.p/src_bootp.c.o
+[7/38] Compiling C object libslirp.so.p/src_dnssearch.c.o
+[8/38] Compiling C object libslirp.so.p/src_ip6_icmp.c.o
+[9/38] Compiling C object libslirp.so.p/src_ip6_output.c.o
+[10/38] Compiling C object libslirp.so.p/src_ip_input.c.o
+[11/38] Compiling C object libslirp.so.p/src_ip_icmp.c.o
+[12/38] Compiling C object libslirp.so.p/src_mbuf.c.o
+[13/38] Compiling C object libslirp.so.p/src_ip_output.c.o
+[14/38] Compiling C object libslirp.so.p/src_misc.c.o
+[15/38] Compiling C object libslirp.so.p/src_ncsi.c.o
+[16/38] Compiling C object libslirp.so.p/src_sbuf.c.o
+[17/38] Compiling C object libslirp.so.p/src_ndp_table.c.o
+[18/38] Compiling C object libslirp.so.p/src_state.c.o
+[19/38] Compiling C object libslirp.so.p/src_stream.c.o
+[20/38] Compiling C object libslirp.so.p/src_socket.c.o
+[21/38] Compiling C object libslirp.so.p/src_slirp.c.o
+[22/38] Compiling C object libslirp.so.p/src_tcp_output.c.o
+[23/38] Compiling C object libslirp.so.p/src_tcp_input.c.o
+[24/38] Compiling C object libslirp.so.p/src_tcp_subr.c.o
+[25/38] Compiling C object libslirp.so.p/src_util.c.o
+[26/38] Compiling C object libslirp.so.p/src_tcp_timer.c.o
+[27/38] Compiling C object libslirp.so.p/src_version.c.o
+[28/38] Compiling C object libslirp.so.p/src_udp.c.o
+[29/38] Compiling C object libslirp.so.p/src_tftp.c.o
+[30/38] Compiling C object pingtest.p/test_pingtest.c.o
+[31/38] Compiling C object libslirp.so.p/src_udp6.c.o
+[32/38] Compiling C object ncsitest.p/test_ncsitest.c.o
+[33/38] Compiling C object libslirp.so.p/src_vmstate.c.o
+[34/38] Linking target libslirp.so
+FAILED: [code=1] libslirp.so 
+aarch64-linux-android29-clang  -o libslirp.so libslirp.so.p/src_arp_table.c.o libslirp.so.p/src_bootp.c.o libslirp.so.p/src_cksum.c.o libslirp.so.p/src_dhcpv6.c.o libslirp.so.p/src_dnssearch.c.o libslirp.so.p/src_if.c.o libslirp.so.p/src_ip6_icmp.c.o libslirp.so.p/src_ip6_input.c.o libslirp.so.p/src_ip6_output.c.o libslirp.so.p/src_ip_icmp.c.o libslirp.so.p/src_ip_input.c.o libslirp.so.p/src_ip_output.c.o libslirp.so.p/src_mbuf.c.o libslirp.so.p/src_misc.c.o libslirp.so.p/src_ncsi.c.o libslirp.so.p/src_ndp_table.c.o libslirp.so.p/src_sbuf.c.o libslirp.so.p/src_slirp.c.o libslirp.so.p/src_socket.c.o libslirp.so.p/src_state.c.o libslirp.so.p/src_stream.c.o libslirp.so.p/src_tcp_input.c.o libslirp.so.p/src_tcp_output.c.o libslirp.so.p/src_tcp_subr.c.o libslirp.so.p/src_tcp_timer.c.o libslirp.so.p/src_tftp.c.o libslirp.so.p/src_udp.c.o libslirp.so.p/src_udp6.c.o libslirp.so.p/src_util.c.o libslirp.so.p/src_version.c.o libslirp.so.p/src_vmstate.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-O1 -shared -fPIC -Wl,-soname,libslirp.so -Wl,-O1 -Wl,--icf=all -Wl,-rpath, -Wl,--version-script,/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/slirp/src/libslirp.map -Wl,--start-group /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libglib-2.0.so /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/lib/libintl.so -Wl,--end-group
+ld.lld: error: /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/slirp/src/libslirp.map:1: unknown directive: SLIRP_4.0
+>>> SLIRP_4.0 {
+>>> ^
+clang: error: linker command failed with exit code 1 (use -v to see invocation)
+ninja: build stopped: subcommand failed.
+make: *** [Makefile:249: deps-slirp] Error 1
