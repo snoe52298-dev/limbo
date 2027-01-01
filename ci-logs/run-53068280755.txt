@@ -1,0 +1,400 @@
+  212 |     le32_to_cpus(&e->data_bits);
+      |                   ^~~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx-endian.c:219:19: warning: taking address of packed member 'offset' of class or structure 'VHDXMetadataTableEntry' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  219 |     cpu_to_le32s(&e->offset);
+      |                   ^~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx-endian.c:220:19: warning: taking address of packed member 'length' of class or structure 'VHDXMetadataTableEntry' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  220 |     cpu_to_le32s(&e->length);
+      |                   ^~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx-endian.c:221:19: warning: taking address of packed member 'data_bits' of class or structure 'VHDXMetadataTableEntry' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  221 |     cpu_to_le32s(&e->data_bits);
+      |                   ^~~~~~~~~~~~
+65 warnings generated.
+  CC      block/parallels.o
+In file included from /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx.c:26:
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx.h:423:19: warning: taking address of packed member 'data1' of class or structure 'MSGUID' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  423 |     le32_to_cpus(&guid->data1);
+      |                   ^~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx.h:424:19: warning: taking address of packed member 'data2' of class or structure 'MSGUID' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  424 |     le16_to_cpus(&guid->data2);
+      |                   ^~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx.h:425:19: warning: taking address of packed member 'data3' of class or structure 'MSGUID' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  425 |     le16_to_cpus(&guid->data3);
+      |                   ^~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx.h:430:19: warning: taking address of packed member 'data1' of class or structure 'MSGUID' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  430 |     cpu_to_le32s(&guid->data1);
+      |                   ^~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx.h:431:19: warning: taking address of packed member 'data2' of class or structure 'MSGUID' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  431 |     cpu_to_le16s(&guid->data2);
+      |                   ^~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx.h:432:19: warning: taking address of packed member 'data3' of class or structure 'MSGUID' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  432 |     cpu_to_le16s(&guid->data3);
+      |                   ^~~~~~~~~~~
+In file included from /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx-log.c:27:
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx.h:423:19: warning: taking address of packed member 'data1' of class or structure 'MSGUID' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  423 |     le32_to_cpus(&guid->data1);
+      |                   ^~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx.h:424:19: warning: taking address of packed member 'data2' of class or structure 'MSGUID' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  424 |     le16_to_cpus(&guid->data2);
+      |                   ^~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx.h:425:19: warning: taking address of packed member 'data3' of class or structure 'MSGUID' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  425 |     le16_to_cpus(&guid->data3);
+      |                   ^~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx.h:430:19: warning: taking address of packed member 'data1' of class or structure 'MSGUID' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  430 |     cpu_to_le32s(&guid->data1);
+      |                   ^~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx.h:431:19: warning: taking address of packed member 'data2' of class or structure 'MSGUID' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  431 |     cpu_to_le16s(&guid->data2);
+      |                   ^~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx.h:432:19: warning: taking address of packed member 'data3' of class or structure 'MSGUID' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  432 |     cpu_to_le16s(&guid->data3);
+      |                   ^~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx-log.c:821:19: warning: taking address of packed member 'union VHDXLogDescriptor::(anonymous at /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx.h:199:5)' of class or structure 'VHDXLogDescriptor' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  821 |     cpu_to_le64s(&desc->leading_bytes);
+      |                   ^~~~~~~~~~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx-log.c:825:19: warning: taking address of packed member 'union VHDXLogDescriptor::(anonymous at /home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx.h:194:5)' of class or structure 'VHDXLogDescriptor' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  825 |     cpu_to_le32s(&desc->trailing_bytes);
+      |                   ^~~~~~~~~~~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx.c:750:19: warning: taking address of packed member 'block_size' of class or structure 'VHDXFileParameters' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  750 |     le32_to_cpus(&s->params.block_size);
+      |                   ^~~~~~~~~~~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx.c:751:19: warning: taking address of packed member 'data_bits' of class or structure 'VHDXFileParameters' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  751 |     le32_to_cpus(&s->params.data_bits);
+      |                   ^~~~~~~~~~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/vhdx.c:1500:23: warning: taking address of packed member 'data_bits' of class or structure 'VHDXFileParameters' may result in an unaligned pointer value [-Waddress-of-packed-member]
+ 1500 |         cpu_to_le32s(&mt_file_params->data_bits);
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~~~
+8 warnings generated.
+  CC      block/blkdebug.o
+9 warnings generated.
+  CC      block/blkverify.o
+  CC      block/blkreplay.o
+  CC      block/block-backend.o
+  CC      block/snapshot.o
+  CC      block/qapi.o
+  CC      block/file-posix.o
+  CC      block/null.o
+  CC      block/mirror.o
+  CC      block/commit.o
+  CC      block/io.o
+  CC      block/throttle-groups.o
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/block/commit.c:154:9: warning: variable 'bytes_written' set but not used [-Wunused-but-set-variable]
+  154 |     int bytes_written = 0;
+      |         ^
+1 warning generated.
+  CC      block/nbd.o
+  CC      block/nbd-client.o
+  CC      block/sheepdog.o
+  CC      block/accounting.o
+  CC      block/dirty-bitmap.o
+  CC      block/write-threshold.o
+  CC      block/backup.o
+  CC      block/replication.o
+  CC      block/crypto.o
+  CC      nbd/server.o
+  CC      nbd/client.o
+  CC      nbd/common.o
+  CC      crypto/init.o
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/nbd/client.c:178:19: warning: taking address of packed member 'magic' of class or structure 'nbd_opt_reply' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  178 |     be64_to_cpus(&reply->magic);
+      |                   ^~~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/nbd/client.c:179:19: warning: taking address of packed member 'option' of class or structure 'nbd_opt_reply' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  179 |     be32_to_cpus(&reply->option);
+      |                   ^~~~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/nbd/client.c:180:19: warning: taking address of packed member 'type' of class or structure 'nbd_opt_reply' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  180 |     be32_to_cpus(&reply->type);
+      |                   ^~~~~~~~~~~
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/nbd/client.c:181:19: warning: taking address of packed member 'length' of class or structure 'nbd_opt_reply' may result in an unaligned pointer value [-Waddress-of-packed-member]
+  181 |     be32_to_cpus(&reply->length);
+      |                   ^~~~~~~~~~~~~
+  CC      crypto/hash.o
+  CC      crypto/hash-glib.o
+4 warnings generated.
+  CC      crypto/hmac.o
+  CC      crypto/hmac-glib.o
+  CC      crypto/aes.o
+  CC      crypto/desrfb.o
+  CC      crypto/cipher.o
+  CC      crypto/tlscreds.o
+  CC      crypto/tlscredsanon.o
+  CC      crypto/tlscredsx509.o
+  CC      crypto/tlssession.o
+  CC      crypto/secret.o
+  CC      crypto/random-platform.o
+  CC      crypto/pbkdf.o
+  CC      crypto/ivgen.o
+  CC      crypto/ivgen-essiv.o
+  CC      crypto/ivgen-plain.o
+  CC      crypto/ivgen-plain64.o
+  CC      crypto/afsplit.o
+  CC      crypto/xts.o
+  CC      crypto/block.o
+  CC      crypto/block-qcow.o
+  CC      crypto/block-luks.o
+  CC      io/channel.o
+  CC      io/channel-buffer.o
+  CC      io/channel-command.o
+  CC      io/channel-file.o
+  CC      io/channel-socket.o
+  CC      io/channel-tls.o
+  CC      io/channel-watch.o
+  CC      io/channel-websock.o
+  CC      io/channel-util.o
+  CC      io/dns-resolver.o
+  CC      io/task.o
+  CC      qmp-introspect.o
+  CC      qapi-types.o
+  CC      qapi-visit.o
+  CC      qapi-event.o
+  CC      qapi/qapi-visit-core.o
+  CC      qapi/qapi-dealloc-visitor.o
+  CC      qapi/qobject-input-visitor.o
+  CC      qapi/qobject-output-visitor.o
+  CC      qapi/qmp-registry.o
+  CC      qapi/qmp-dispatch.o
+  CC      qapi/string-input-visitor.o
+  CC      qapi/string-output-visitor.o
+  CC      qapi/opts-visitor.o
+  CC      qapi/qapi-clone-visitor.o
+  CC      qapi/qmp-event.o
+  CC      qapi/qapi-util.o
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/qapi/qapi-clone-visitor.c:39:12: warning: 'g_memdup' is deprecated: Use 'g_memdup2' instead [-Wdeprecated-declarations]
+   39 |     *obj = g_memdup(*obj, size);
+      |            ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/gstrfuncs.h:337:1: note: 'g_memdup' has been explicitly marked deprecated here
+  337 | GLIB_DEPRECATED_IN_2_68_FOR (g_memdup2)
+      | ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/glib-visibility.h:752:40: note: expanded from macro 'GLIB_DEPRECATED_IN_2_68_FOR'
+  752 | #define GLIB_DEPRECATED_IN_2_68_FOR(f) GLIB_DEPRECATED_FOR (f)
+      |                                        ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/glib-visibility.h:31:32: note: expanded from macro 'GLIB_DEPRECATED_FOR'
+   31 | #define GLIB_DEPRECATED_FOR(f) G_DEPRECATED_FOR(f) _GLIB_EXTERN
+      |                                ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/gmacros.h:1313:44: note: expanded from macro 'G_DEPRECATED_FOR'
+ 1313 | #define G_DEPRECATED_FOR(f) __attribute__((__deprecated__("Use '" #f "' instead")))
+      |                                            ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/qapi/qapi-clone-visitor.c:67:18: warning: 'g_memdup' is deprecated: Use 'g_memdup2' instead [-Wdeprecated-declarations]
+   67 |     tail->next = g_memdup(tail->next, size);
+      |                  ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/gstrfuncs.h:337:1: note: 'g_memdup' has been explicitly marked deprecated here
+  337 | GLIB_DEPRECATED_IN_2_68_FOR (g_memdup2)
+      | ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/glib-visibility.h:752:40: note: expanded from macro 'GLIB_DEPRECATED_IN_2_68_FOR'
+  752 | #define GLIB_DEPRECATED_IN_2_68_FOR(f) GLIB_DEPRECATED_FOR (f)
+      |                                        ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/glib-visibility.h:31:32: note: expanded from macro 'GLIB_DEPRECATED_FOR'
+   31 | #define GLIB_DEPRECATED_FOR(f) G_DEPRECATED_FOR(f) _GLIB_EXTERN
+      |                                ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/gmacros.h:1313:44: note: expanded from macro 'G_DEPRECATED_FOR'
+ 1313 | #define G_DEPRECATED_FOR(f) __attribute__((__deprecated__("Use '" #f "' instead")))
+      |                                            ^
+2 warnings generated.
+  CC      qobject/qnull.o
+  CC      qobject/qint.o
+  CC      qobject/qstring.o
+  CC      qobject/qdict.o
+  CC      qobject/qlist.o
+  CC      qobject/qfloat.o
+  CC      qobject/qbool.o
+  CC      qobject/qjson.o
+  CC      qobject/qobject.o
+  CC      qobject/json-lexer.o
+  CC      qobject/json-streamer.o
+  CC      qobject/json-parser.o
+  CC      trace/control.o
+  CC      trace/qmp.o
+  CC      util/osdep.o
+  CC      util/cutils.o
+  CC      util/unicode.o
+  CC      util/qemu-timer-common.o
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/util/cutils.c:244:23: warning: implicit conversion from 'unsigned long' to 'double' changes value from 18446744073709550592 to 18446744073709551616 [-Wimplicit-const-int-float-conversion]
+  244 |     if ((val * mul >= 0xfffffffffffffc00) || val < 0) {
+      |                    ~~ ^~~~~~~~~~~~~~~~~~
+  CC      util/bufferiszero.o
+1 warning generated.
+  CC      util/lockcnt.o
+  CC      util/aiocb.o
+  CC      util/async.o
+  CC      util/thread-pool.o
+  CC      util/qemu-timer.o
+  CC      util/main-loop.o
+  CC      util/iohandler.o
+  CC      util/aio-posix.o
+  CC      util/compatfd.o
+  CC      util/event_notifier-posix.o
+  CC      util/mmap-alloc.o
+  CC      util/oslib-posix.o
+  CC      util/qemu-openpty.o
+  CC      util/qemu-thread-posix.o
+  CC      util/memfd.o
+  CC      util/envlist.o
+  CC      util/path.o
+  CC      util/module.o
+  CC      util/host-utils.o
+  CC      util/bitmap.o
+  CC      util/bitops.o
+  CC      util/hbitmap.o
+  CC      util/fifo8.o
+  CC      util/acl.o
+  CC      util/error.o
+  CC      util/qemu-error.o
+  CC      util/id.o
+  CC      util/iov.o
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/util/qemu-error.c:190:5: warning: 'GTimeVal' is deprecated: Use 'GDateTime' instead [-Wdeprecated-declarations]
+  190 |     GTimeVal tv;
+      |     ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/gtypes.h:620:35: note: 'GTimeVal' has been explicitly marked deprecated here
+  620 | typedef struct _GTimeVal GTimeVal GLIB_DEPRECATED_TYPE_IN_2_62_FOR(GDateTime);
+      |                                   ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/glib-visibility.h:656:45: note: expanded from macro 'GLIB_DEPRECATED_TYPE_IN_2_62_FOR'
+  656 | #define GLIB_DEPRECATED_TYPE_IN_2_62_FOR(f) GLIB_DEPRECATED_TYPE_FOR (f)
+      |                                             ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/gmacros.h:1365:37: note: expanded from macro 'GLIB_DEPRECATED_TYPE_FOR'
+ 1365 | #define GLIB_DEPRECATED_TYPE_FOR(f) G_DEPRECATED_FOR(f)
+      |                                     ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/gmacros.h:1313:44: note: expanded from macro 'G_DEPRECATED_FOR'
+ 1313 | #define G_DEPRECATED_FOR(f) __attribute__((__deprecated__("Use '" #f "' instead")))
+      |                                            ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/util/qemu-error.c:194:9: warning: 'g_get_current_time' is deprecated: Use 'g_get_real_time' instead [-Wdeprecated-declarations]
+  194 |         g_get_current_time(&tv);
+      |         ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/gmain.h:841:1: note: 'g_get_current_time' has been explicitly marked deprecated here
+  841 | GLIB_DEPRECATED_IN_2_62_FOR(g_get_real_time)
+      | ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/glib-visibility.h:650:40: note: expanded from macro 'GLIB_DEPRECATED_IN_2_62_FOR'
+  650 | #define GLIB_DEPRECATED_IN_2_62_FOR(f) GLIB_DEPRECATED_FOR (f)
+      |                                        ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/glib-visibility.h:31:32: note: expanded from macro 'GLIB_DEPRECATED_FOR'
+   31 | #define GLIB_DEPRECATED_FOR(f) G_DEPRECATED_FOR(f) _GLIB_EXTERN
+      |                                ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/gmacros.h:1313:44: note: expanded from macro 'G_DEPRECATED_FOR'
+ 1313 | #define G_DEPRECATED_FOR(f) __attribute__((__deprecated__("Use '" #f "' instead")))
+      |                                            ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/util/qemu-error.c:195:19: warning: 'g_time_val_to_iso8601' is deprecated: Use 'g_date_time_format' instead [-Wdeprecated-declarations]
+  195 |         timestr = g_time_val_to_iso8601(&tv);
+      |                   ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/gtimer.h:75:1: note: 'g_time_val_to_iso8601' has been explicitly marked deprecated here
+   75 | GLIB_DEPRECATED_IN_2_62_FOR(g_date_time_format)
+      | ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/glib-visibility.h:650:40: note: expanded from macro 'GLIB_DEPRECATED_IN_2_62_FOR'
+  650 | #define GLIB_DEPRECATED_IN_2_62_FOR(f) GLIB_DEPRECATED_FOR (f)
+      |                                        ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/glib-visibility.h:31:32: note: expanded from macro 'GLIB_DEPRECATED_FOR'
+   31 | #define GLIB_DEPRECATED_FOR(f) G_DEPRECATED_FOR(f) _GLIB_EXTERN
+      |                                ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/gmacros.h:1313:44: note: expanded from macro 'G_DEPRECATED_FOR'
+ 1313 | #define G_DEPRECATED_FOR(f) __attribute__((__deprecated__("Use '" #f "' instead")))
+      |                                            ^
+  CC      util/qemu-config.o
+3 warnings generated.
+  CC      util/qemu-sockets.o
+  CC      util/uri.o
+  CC      util/notify.o
+  CC      util/qemu-option.o
+  CC      util/qemu-progress.o
+  CC      util/keyval.o
+  CC      util/hexdump.o
+  CC      util/crc32c.o
+  CC      util/uuid.o
+  CC      util/throttle.o
+  CC      util/getauxval.o
+  CC      util/readline.o
+  CC      util/rcu.o
+  CC      util/qemu-coroutine.o
+  CC      util/qemu-coroutine-lock.o
+  CC      util/qemu-coroutine-io.o
+  CC      util/qemu-coroutine-sleep.o
+  CC      util/coroutine-sigaltstack.o
+  CC      util/buffer.o
+  CC      util/timed-average.o
+  CC      util/base64.o
+  CC      util/log.o
+  CC      util/qdist.o
+  CC      util/qht.o
+  CC      util/range.o
+  CC      util/systemd.o
+  CC      crypto/pbkdf-stub.o
+  CC      stubs/arch-query-cpu-def.o
+  CC      stubs/arch-query-cpu-model-expansion.o
+  CC      stubs/arch-query-cpu-model-comparison.o
+  CC      stubs/arch-query-cpu-model-baseline.o
+  CC      stubs/bdrv-next-monitor-owned.o
+  CC      stubs/blk-commit-all.o
+  CC      stubs/blockdev-close-all-bdrv-states.o
+  CC      stubs/clock-warp.o
+  CC      stubs/cpu-get-clock.o
+  CC      stubs/cpu-get-icount.o
+  CC      stubs/dump.o
+  CC      stubs/error-printf.o
+  CC      stubs/fdset.o
+  CC      stubs/gdbstub.o
+  CC      stubs/get-vm-name.o
+  CC      stubs/iothread.o
+  CC      stubs/iothread-lock.o
+  CC      stubs/is-daemonized.o
+  CC      stubs/machine-init-done.o
+  CC      stubs/migr-blocker.o
+  CC      stubs/monitor.o
+  CC      stubs/notify-event.o
+  CC      stubs/qtest.o
+  CC      stubs/replay.o
+  CC      stubs/runstate-check.o
+  CC      stubs/set-fd-handler.o
+  CC      stubs/slirp.o
+  CC      stubs/sysbus.o
+  CC      stubs/trace-control.o
+  CC      stubs/uuid.o
+  CC      stubs/vm-stop.o
+  CC      stubs/vmstate.o
+  CC      stubs/qmp_pc_dimm_device_list.o
+  CC      stubs/target-monitor-defs.o
+  CC      stubs/target-get-monitor-def.o
+  CC      stubs/pc_madt_cpu_entry.o
+  CC      stubs/vmgenid.o
+  CC      blockdev.o
+  CC      blockdev-nbd.o
+  CC      iothread.o
+  CC      qdev-monitor.o
+  CC      device-hotplug.o
+  CC      os-posix.o
+  CC      page_cache.o
+  CC      accel.o
+  CC      bt-host.o
+  CC      bt-vhci.o
+  CC      dma-helpers.o
+  CC      vl.o
+  CC      tpm.o
+  CC      device_tree.o
+  CC      qmp-marshal.o
+  CC      qmp.o
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/vl.c:2281:15: warning: 'g_memdup' is deprecated: Use 'g_memdup2' instead [-Wdeprecated-declarations]
+ 2281 |         buf = g_memdup(str, size);
+      |               ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/gstrfuncs.h:337:1: note: 'g_memdup' has been explicitly marked deprecated here
+  337 | GLIB_DEPRECATED_IN_2_68_FOR (g_memdup2)
+      | ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/glib-visibility.h:752:40: note: expanded from macro 'GLIB_DEPRECATED_IN_2_68_FOR'
+  752 | #define GLIB_DEPRECATED_IN_2_68_FOR(f) GLIB_DEPRECATED_FOR (f)
+      |                                        ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/glib-visibility.h:31:32: note: expanded from macro 'GLIB_DEPRECATED_FOR'
+   31 | #define GLIB_DEPRECATED_FOR(f) G_DEPRECATED_FOR(f) _GLIB_EXTERN
+      |                                ^
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/deps-prefix/include/glib-2.0/glib/gmacros.h:1313:44: note: expanded from macro 'G_DEPRECATED_FOR'
+ 1313 | #define G_DEPRECATED_FOR(f) __attribute__((__deprecated__("Use '" #f "' instead")))
+      |                                            ^
+  CC      hmp.o
+  CC      cpus-common.o
+  CC      audio/audio.o
+  CC      audio/noaudio.o
+1 warning generated.
+  CC      audio/wavaudio.o
+  CC      audio/mixeng.o
+  CC      audio/sdlaudio.o
+  CC      audio/wavcapture.o
+/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/audio/sdlaudio.c:25:10: fatal error: 'SDL.h' file not found
+   25 | #include <SDL.h>
+      |          ^~~~~~~
+1 error generated.
+make: *** [/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/rules.mak:69: audio/sdlaudio.o] Error 1
+make: *** Waiting for unfinished jobs....
+make: Leaving directory '/home/runner/work/limbo/limbo/limbo-android-lib/src/main/jni/downloads/qemu-2.9.1/build291'
