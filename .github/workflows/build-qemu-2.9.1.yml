@@ -77,6 +77,10 @@ jobs:
         working-directory: ${{ env.JNI }}
         run: make deps 2>&1 | tee -a /tmp/build.log
 
+      - name: Fetch + patch QEMU 11.1.3 tree (JNI glue includes its headers)
+        working-directory: ${{ env.JNI }}
+        run: ./build-qemu.sh 11.1.3 --fetch 2>&1 | tee -a /tmp/build.log
+
       - name: Build libcompat-limbo.so and SDL2 (make ndk)
         working-directory: ${{ env.JNI }}
         run: make ndk 2>&1 | tee -a /tmp/build.log
