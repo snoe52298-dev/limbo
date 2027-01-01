@@ -324,7 +324,7 @@ build_291() {
         --disable-gtk \
         --disable-vte \
         --disable-opengl \
-        --extra-cflags="-fPIC -DSDL_MAIN_HANDLED -O3 -I$JNI_ROOT/SDL2/include -I$JNI_ROOT/compat -D__LIMBO_SDL_FORCE_HARDWARE_RENDERING__ -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DCONFIG_LINUX -include $JNI_ROOT/compat/limbo_logutils.h -include $JNI_ROOT/compat/limbo_compat_filesystem.h -include $JNI_ROOT/compat/limbo_compat_qemu.h -include $JNI_ROOT/compat/limbo_compat_macros.h -include $JNI_ROOT/compat/limbo_compat.h" \
+        --extra-cflags="-fPIC -DSDL_MAIN_HANDLED -O3 -I$JNI_ROOT/SDL2/include -I$JNI_ROOT/compat -D__LIMBO_SDL_FORCE_HARDWARE_RENDERING__ -D__LIMBO__ -D__ANDROID__ -DANDROID -D__linux__ -DCONFIG_LINUX -D__ANDROID_HAS_SIGNAL__ -D__ANDROID_HAS_FS_IOC__ -D__ANDROID_HAS_SYS_GETTID__ -D__ANDROID_HAS_PARPORT__ -D__ANDROID_HAS_IEEE__ -D__ANDROID_HAS_STATVFS__ -D__ANDROID__HAS_PTHREAD_ATFORK_ -D__ANDROID_HAVE_STRCHRNUL__ -include $JNI_ROOT/compat/limbo_logutils.h -include $JNI_ROOT/compat/limbo_compat_filesystem.h -include $JNI_ROOT/compat/limbo_compat_qemu.h -include $JNI_ROOT/compat/limbo_compat_macros.h -include $JNI_ROOT/compat/limbo_compat.h" \
         --extra-ldflags="-shared -L$LIBS_DIR -lcompat-limbo -llog" )
     say "building qemu-system-x86_64 (2.9.1)"
     make -C "$BUILD_291" -j "$JOBS" subdir-x86_64-softmmu
